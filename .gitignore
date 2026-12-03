@@ -8,3 +8,7 @@ venv/
 cad/lh1/visualise/out_family/stl/
 cad/lh1/visualise/out_family/mvp/stl/
 *.log
+# local website builds
+docs/.jekyll-cache/
+docs/_site/
+_site/

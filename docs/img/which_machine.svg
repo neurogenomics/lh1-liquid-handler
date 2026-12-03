@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="790" viewBox="0 0 1240 790" role="img" aria-label="Which machine for which job"><title>Which machine for which job</title><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f24"/></marker></defs><rect x="0.5" y="0.5" width="1239" height="789" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/><text x="28.0" y="44.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="26" font-weight="bold" text-anchor="start" fill="#1b1f24">Which machine for which job</text>
+<text x="28.0" y="72.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#4b5563">Start from the work you do, not from the machine.</text>
+<text x="40.0" y="112.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#4b5563">If your work is...</text>
+<text x="560.0" y="112.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#4b5563">...look at</text>
+<rect x="40.0" y="130.0" width="430.0" height="96.0" rx="6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="54.0" y="184.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">One channel and one plate</text>
+<rect x="560.0" y="130.0" width="640.0" height="96.0" rx="6" fill="#dcfce7" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="574.0" y="160.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">Convert a 3D printer, or build an open single-channel machine</text>
+<text x="574.0" y="187.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">Printer conversions cost about USD 150-400 as published (liquid-handler-marlin,</text>
+<text x="574.0" y="206.5" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">i3mega-pipettebot, PALH). Measured single-channel builds: BioCloneBot, OTTO.</text>
+<line x1="474.0" y1="178.0" x2="554.0" y2="178.0" stroke="#1b1f24" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="40.0" y="248.0" width="430.0" height="96.0" rx="6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="54.0" y="290.1" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">The same reagents added across many</text>
+<text x="54.0" y="313.9" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">plates</text>
+<rect x="560.0" y="248.0" width="640.0" height="96.0" rx="6" fill="#fef3c7" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="574.0" y="278.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">A bulk or non-contact dispenser</text>
+<text x="574.0" y="305.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">Peristaltic or micro-diaphragm dispensers fill whole plates fast. They dispense only.</text>
+<line x1="474.0" y1="296.0" x2="554.0" y2="296.0" stroke="#1b1f24" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="40.0" y="366.0" width="430.0" height="96.0" rx="6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="54.0" y="420.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">Transfers under a microlitre</text>
+<rect x="560.0" y="366.0" width="640.0" height="96.0" rx="6" fill="#fef3c7" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="574.0" y="396.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">An acoustic or micro-diaphragm dispenser</text>
+<text x="574.0" y="423.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">Drops of nanolitres with no tips. They cannot aspirate from a sample well.</text>
+<line x1="474.0" y1="414.0" x2="554.0" y2="414.0" stroke="#1b1f24" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="40.0" y="484.0" width="430.0" height="96.0" rx="6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="54.0" y="526.1" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">Multi-step plate work, a fresh tip per</text>
+<text x="54.0" y="549.9" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">sample, small irregular batches</text>
+<rect x="560.0" y="484.0" width="640.0" height="96.0" rx="6" fill="#dbeafe" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="574.0" y="514.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">One tip-based eight-channel machine</text>
+<text x="574.0" y="541.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">Aspirates, mixes, dilutes, clears beads on a magnet. A commercial low-cost robot does</text>
+<text x="574.0" y="560.5" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">this today. This is what LH-1 is designed for; it is not built.</text>
+<line x1="474.0" y1="532.0" x2="554.0" y2="532.0" stroke="#1b1f24" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="40.0" y="602.0" width="430.0" height="96.0" rx="6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="54.0" y="656.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">You need it working next month</text>
+<rect x="560.0" y="602.0" width="640.0" height="96.0" rx="6" fill="#f3f4f6" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="574.0" y="632.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">Buy a commercial robot</text>
+<text x="574.0" y="659.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">Built, measured and supported. Every commercial machine beats LH-1 today on every</text>
+<text x="574.0" y="678.5" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">measured property, because LH-1 has none.</text>
+<line x1="474.0" y1="650.0" x2="554.0" y2="650.0" stroke="#1b1f24" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="40.0" y="732.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#4b5563">Validated or regulated work needs a validated instrument: buy one.</text><text x="28" y="772" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#4b5563">LH-1 is a design. Nothing is built or measured.</text></svg>

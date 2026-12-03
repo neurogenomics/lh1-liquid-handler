@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en-GB' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+{%- assign page_title = page.title | default: site.title -%}
+{%- if page.url == "/" or page.url == "/index.html" %}
+<title>{{ site.title }}: an open liquid-handling robot you build yourself</title>
+{%- else %}
+<title>{{ page_title | strip_html }} | {{ site.title }}</title>
+{%- endif %}
+<meta name="description" content="{{ page.description | default: site.description | strip_html | escape }}">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">LH-1</span><span class="brand-text">an open liquid-handling robot you build yourself</span></a>
+    <a class="repo" href="https://github.com/{{ site.repository }}">Files on GitHub</a>
+  </div>
+  <nav class="wrap site-nav" aria-label="Main">
+    <ul>
+      {%- for item in site.nav_main %}
+      <li><a href="{% if item.href %}{{ item.href }}{% else %}{{ item.url | relative_url }}{% endif %}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+      {%- endfor %}
+      <li class="ref">
+        <details>
+          <summary>Reference</summary>
+          <ul>
+            <li class="ref-note">Generated from the design files</li>
+            {%- for item in site.nav_reference %}
+            <li><a href="{% if item.href %}{{ item.href }}{% else %}{{ item.url | relative_url }}{% endif %}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+            {%- endfor %}
+          </ul>
+        </details>
+      </li>
+    </ul>
+  </nav>
+</header>
+<div class="status" role="note">
+  <div class="wrap"><strong>Design stage:</strong> nothing built or measured yet. Every figure is calculated, assumed or quoted from a named source.</div>
+</div>
+<main id="main" class="wrap content">
+{{ content }}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>LH-1 is open hardware under the <a href="https://github.com/{{ site.repository }}/blob/main/LICENSE">CERN Open Hardware Licence v2, strongly reciprocal</a>. It is a design: nothing has been built or measured, and there is no safety assessment.</p>
+    <p><a href="https://github.com/{{ site.repository }}">Repository</a> · <a href="https://github.com/{{ site.repository }}/blob/main/docs/{{ page.path }}">This page's source</a> · <a href="https://github.com/{{ site.repository }}/issues">Report a mistake</a></p>
+  </div>
+</footer>
+</body>
+</html>

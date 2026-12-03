@@ -76,7 +76,7 @@ Changing a tool is a MANUAL job at this stage: support the tool, loosen the scre
 | tool plates | 0 | 8 |
 
 
-Full list: [parts_MVP.csv](../cad/lh1/machine_family/out/MVP/parts_MVP.csv). Bought lines:
+Full list: [parts_MVP.csv](https://github.com/neurogenomics/lh1-liquid-handler/blob/main/cad/lh1/machine_family/out/MVP/parts_MVP.csv). Bought lines:
 
 | Part | Qty | Sub-assembly | Note |
 |---|---|---|---|
@@ -257,7 +257,7 @@ Bill of materials: 104 lines (out/mvp/electrical_bom_MVP.csv), including 8 bridg
   - the guard (full enclosure, coded door sensor, as the starter); SELV/PELV decision; conductor protection table for the fitted fuses.
 ```
 
-Files: [wiring_MVP.csv](../electronics/lh1/out/mvp/wiring_MVP.csv), [electrical_bom_MVP.csv](../electronics/lh1/out/mvp/electrical_bom_MVP.csv), [budgets_MVP.json](../electronics/lh1/out/mvp/budgets_MVP.json), [mvp_electrical_notes.txt](../electronics/lh1/out/mvp/mvp_electrical_notes.txt).
+Files: [wiring_MVP.csv](https://github.com/neurogenomics/lh1-liquid-handler/blob/main/electronics/lh1/out/mvp/wiring_MVP.csv), [electrical_bom_MVP.csv](https://github.com/neurogenomics/lh1-liquid-handler/blob/main/electronics/lh1/out/mvp/electrical_bom_MVP.csv), [budgets_MVP.json](https://github.com/neurogenomics/lh1-liquid-handler/blob/main/electronics/lh1/out/mvp/budgets_MVP.json), [mvp_electrical_notes.txt](https://github.com/neurogenomics/lh1-liquid-handler/blob/main/electronics/lh1/out/mvp/mvp_electrical_notes.txt).
 
 
 ## Firmware profile
@@ -269,7 +269,7 @@ observes 'on'; after an eject the tips are UNKNOWN until the tip gate (fitted, a
 commissioned a person confirms (LH_TIPS_CONFIRM), exactly as the starter. Printer Z (the gripper Z on head_a EZ3) has no motor: homing_override
 declares it at 0 and every G0/G1 Z refuses. Dispensing over B3 refuses DEVICE_ABSENT (no liquid waste); module, shaker, TC-1 and tip-parking places refuse descents.
 ```
-The profile is [lh1_profile_MVP.cfg](../firmware/lh1/lh1_profile_MVP.cfg); the generated top file is [printer_MVP.cfg](../firmware/lh1/printer_MVP.cfg). Klipper has not loaded either.
+The profile is [lh1_profile_MVP.cfg](https://github.com/neurogenomics/lh1-liquid-handler/blob/main/firmware/lh1/lh1_profile_MVP.cfg); the generated top file is [printer_MVP.cfg](https://github.com/neurogenomics/lh1-liquid-handler/blob/main/firmware/lh1/printer_MVP.cfg). Klipper has not loaded either.
 
 
 ## Commissioning checks and the demonstration run

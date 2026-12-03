@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1147" viewBox="0 0 1240 1147" role="img" aria-label="The LH-1 build path"><title>The LH-1 build path</title><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f24"/></marker></defs><rect x="0.5" y="0.5" width="1239" height="1146" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/><text x="28.0" y="44.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="26" font-weight="bold" text-anchor="start" fill="#1b1f24">The LH-1 build path</text>
+<text x="28.0" y="72.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#4b5563">Each stage must pass before the next starts. All pass figures are proposed, to be agreed before the stage.</text>
+<rect x="40.0" y="104.0" width="640.0" height="188.8" rx="6" fill="#dbeafe" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="54.0" y="136.9" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="21" font-weight="bold" text-anchor="start" fill="#1b1f24">Stage 0. Pipette test stand</text>
+<text x="54.0" y="167.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">One vertical axis, one pipette in its cradle, the plunger pusher, load cells</text>
+<text x="54.0" y="189.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">and a balance. No gantry.</text>
+<text x="54.0" y="211.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">Proves: eight tips seat and seal against sideways offset and tilt; volume</text>
+<text x="54.0" y="233.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">per channel by weight; forces.</text>
+<text x="54.0" y="255.6" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">Stop rule: if a pressed hand pipette fails, try lip-seal tips and a sprung</text>
+<text x="54.0" y="277.6" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">head; then a bought robot pipette head. We will not design our own piston.</text>
+<rect x="40.0" y="322.9" width="640.0" height="188.8" rx="6" fill="#dbeafe" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="54.0" y="355.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="21" font-weight="bold" text-anchor="start" fill="#1b1f24">Stage 1. Move liquid</text>
+<text x="54.0" y="386.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">One eight-channel head over five fixed places: tips, reservoir, two plates,</text>
+<text x="54.0" y="408.1" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">tip waste.</text>
+<text x="54.0" y="430.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">Proves: a full 96-well plate filled within tolerance; 1,920 tips with no</text>
+<text x="54.0" y="452.3" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">failure; nozzle deflection and repeatability measured.</text>
+<text x="54.0" y="474.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">Stop rule: if deflection or repeatability fails, fix the gantry before</text>
+<text x="54.0" y="496.5" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">adding anything.</text>
+<rect x="40.0" y="541.7" width="640.0" height="122.5" rx="6" fill="#dbeafe" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="54.0" y="574.6" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="21" font-weight="bold" text-anchor="start" fill="#1b1f24">Stage 2. Run a real procedure unattended</text>
+<text x="54.0" y="604.9" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">Software: deck definitions, catching a missed tip, error recovery, a log.</text>
+<text x="54.0" y="627.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">Proves: five runs in a row with no undetected error, compared with the same</text>
+<text x="54.0" y="649.1" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">work by hand.</text>
+<rect x="40.0" y="694.2" width="640.0" height="49.0" rx="6" fill="#f3f4f6" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="54.0" y="726.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#1b1f24">Stage 3. Second carriage with a single-channel pipette</text>
+<rect x="40.0" y="773.2" width="640.0" height="49.0" rx="6" fill="#f3f4f6" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="54.0" y="805.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#1b1f24">Stage 4. Plate gripper and lids</text>
+<rect x="40.0" y="852.2" width="640.0" height="77.1" rx="6" fill="#f3f4f6" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="54.0" y="884.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#1b1f24">Stage 5. Deck modules, one at a time</text>
+<text x="54.0" y="913.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">Magnet, heater-shaker, cold block, then the thermocycler.</text>
+<rect x="40.0" y="959.4" width="640.0" height="49.0" rx="6" fill="#f3f4f6" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="54.0" y="991.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#1b1f24">Stage 6. Cameras, tip supply towers, tip parking</text>
+<rect x="40.0" y="1038.3" width="640.0" height="49.0" rx="6" fill="#f3f4f6" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="54.0" y="1070.3" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#1b1f24">Stage 7. Larger sizes (M and L)</text>
+<line x1="360.0" y1="294.9" x2="360.0" y2="319.9" stroke="#1b1f24" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="360.0" y1="513.7" x2="360.0" y2="538.7" stroke="#1b1f24" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="360.0" y1="666.2" x2="360.0" y2="691.2" stroke="#1b1f24" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="360.0" y1="745.2" x2="360.0" y2="770.2" stroke="#1b1f24" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="360.0" y1="824.2" x2="360.0" y2="849.2" stroke="#1b1f24" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="360.0" y1="931.4" x2="360.0" y2="956.4" stroke="#1b1f24" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="360.0" y1="1010.4" x2="360.0" y2="1035.3" stroke="#1b1f24" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="740.0" y="104.0" width="460.0" height="165.5" rx="6" fill="#fef3c7" stroke="#1b1f24" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="754.0" y="136.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#1b1f24">In parallel with Stage 0, on paper</text>
+<text x="754.0" y="165.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">Redraw the gantry short: a low beam and about 150 mm</text>
+<text x="754.0" y="187.1" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">of Z travel instead of 345 mm.</text>
+<text x="754.0" y="209.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">Cost the parts for Stages 0 and 1.</text>
+<text x="754.0" y="231.3" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">A tolerance stack-up that decides belts or screws.</text>
+<text x="754.0" y="253.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">A competent review of the mains wiring and interlocks.</text>
+<line x1="736.0" y1="144.0" x2="684.0" y2="144.0" stroke="#1b1f24" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="740.0" y="322.9" width="460.0" height="187.6" rx="6" fill="#dcfce7" stroke="#1b1f24" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="754.0" y="354.9" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#1b1f24">Optional shortcut: a branch, not a stage</text>
+<text x="754.0" y="383.9" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">If Stage 0 passed and the short gantry is not ready:</text>
+<text x="754.0" y="406.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">mount the same head on a bought hobby CNC router with</text>
+<text x="754.0" y="428.1" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">rails, ball screws and a fixed bed.</text>
+<text x="754.0" y="450.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">Untested. It must push at least 180 N down and hold</text>
+<text x="754.0" y="472.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">0.4 mm at the nozzle. Nobody has built a liquid</text>
+<text x="754.0" y="494.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">handler on one.</text>
+<path d="M684,272.85 C720,272.85 700,352.85 736,352.85" stroke="#1b1f24" stroke-width="1.5" fill="none" marker-end="url(#arr)" stroke-dasharray="5 4"/>
+<path d="M736,490.45000000000005 C690,490.45000000000005 730,571.7 684,571.7" stroke="#1b1f24" stroke-width="1.5" fill="none" marker-end="url(#arr)" stroke-dasharray="5 4"/>
+<text x="750.0" y="536.5" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#4b5563" font-style="italic">If the router carries the head well, LH-1's own</text>
+<text x="750.0" y="556.5" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#4b5563" font-style="italic">frame may not be justified for this stage.</text>
+<rect x="740.0" y="773.2" width="460.0" height="190.5" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="3 5"/>
+<text x="754.0" y="805.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#1b1f24">Deferred, not numbered: automatic tool</text>
+<text x="754.0" y="830.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="20" font-weight="bold" text-anchor="start" fill="#1b1f24">exchange</text>
+<text x="754.0" y="859.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">Failed two independent design checks. Until a coupling</text>
+<text x="754.0" y="881.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">is proven on the test stand, pipettes are changed by</text>
+<text x="754.0" y="903.5" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">hand: one screw on a clamp, about a minute.</text>
+<text x="754.0" y="925.5" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">If it returns, it will adopt the twist-lock kinematic</text>
+<text x="754.0" y="947.6" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="17" font-weight="normal" text-anchor="start" fill="#1b1f24">coupling that open tool-changing machines use.</text>
+<text x="970.0" y="761.2" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#4b5563" font-style="italic">set aside</text><text x="28" y="1129" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#4b5563">LH-1 is a design. Nothing is built or measured.</text></svg>

@@ -91,4 +91,4 @@ Where the commercial machines are stronger, the table says so: they are on sale,
 | L15 | earlier survey, not included |
 
 
-The full comparison as data: [capability_comparison_2026-11-24.json](../evidence/capability_comparison_2026-11-24.json).
+The full comparison as data: [capability_comparison_2026-11-24.json](https://github.com/neurogenomics/lh1-liquid-handler/blob/main/evidence/capability_comparison_2026-11-24.json).

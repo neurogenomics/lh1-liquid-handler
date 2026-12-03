@@ -7,8 +7,8 @@ on:
 
 jobs:
   checks:
-    # the organisation's own runner; GitHub-hosted only for pull requests from forks
-    runs-on: ${{ (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository) && 'ubuntu-latest' || fromJSON('["self-hosted","lab-sandbox"]') }}
+    # GitHub-hosted runner: the repository is public
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

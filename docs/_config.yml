@@ -1,0 +1,64 @@
+# Website for LH-1, served by GitHub Pages from docs/ on the main branch with GitHub's built-in Jekyll.
+# Pages need no front matter: GitHub's default plugins give each Markdown page the "default" layout, take the title
+# from its first heading, and turn relative links to .md files into links to the built .html pages.
+title: LH-1
+description: A published design for an enclosed, eight-channel liquid-handling robot that a careful amateur could build from bought parts. Nothing has been built or measured yet.
+baseurl: "/lh1-liquid-handler"
+url: "https://neurogenomics.github.io"
+repository: neurogenomics/lh1-liquid-handler
+lang: en-GB
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+highlighter: rouge
+
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+titles_from_headings:
+  enabled: true
+  strip_title: false
+  collections: false
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Instructions for AI agents are not part of the website.
+exclude:
+  - AGENTS.md
+
+# Navigation (url is the built page; the layout adds the baseurl)
+nav_main:
+  - { title: "Home", url: "/" }
+  - { title: "Build path", url: "/build-path.html" }
+  - { title: "Why this design", url: "/why-this-design.html" }
+  - { title: "Gantry", url: "/gantry.html" }
+  - { title: "Alternatives", url: "/alternatives.html" }
+  - { title: "Pipetting", url: "/pipetting.html" }
+  - { title: "Other machines", url: "/landscape.html" }
+  - { title: "Files", url: "/files.html" }
+  - { title: "Glossary", url: "/glossary.html" }
+nav_reference:
+  - { title: "The first-stage build (MVP)", url: "/mvp.html" }
+  - { title: "Capabilities", url: "/capabilities.html" }
+  - { title: "Comparison with commercial machines", url: "/comparison.html" }
+  - { title: "Architecture", url: "/architecture.html" }
+  - { title: "Design decisions", url: "/design-decisions.html" }
+  - { title: "Open problems", url: "/open-problems.html" }
+  - { title: "Safety", url: "/safety.html" }
+  - { title: "Bench rig", url: "/bench-rig.html" }
+  - { title: "Pictures", url: "/pictures.html" }
+  - { title: "Drawings", url: "/drawings.html" }
+  # GitHub's Jekyll leaves CONTRIBUTING.md unrendered, so this entry links to the file on GitHub.
+  - { title: "Contributing", href: "https://github.com/neurogenomics/lh1-liquid-handler/blob/main/docs/CONTRIBUTING.md" }

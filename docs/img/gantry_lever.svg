@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1017" viewBox="0 0 1240 1017" role="img" aria-label="Why the tall gantry is the weak point"><title>Why the tall gantry is the weak point</title><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b1f24"/></marker></defs><rect x="0.5" y="0.5" width="1239" height="1016" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/><text x="28.0" y="44.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="26" font-weight="bold" text-anchor="start" fill="#1b1f24">Why the tall gantry is the weak point</text>
+<text x="28.0" y="72.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#4b5563">Side view. Pushing eight tips on pushes the head back up. A small turn at the beam becomes a sideways shift at the tips.</text>
+<rect x="320.0" y="260.0" width="40.0" height="80.0" rx="2" fill="#e5e7eb" stroke="#1b1f24" stroke-width="2"/>
+<rect x="324.0" y="264.0" width="32.0" height="72.0" rx="1" fill="#ffffff" stroke="#1b1f24" stroke-width="1"/>
+<text x="310.0" y="352.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#1b1f24">beam</text>
+<rect x="360.0" y="274.0" width="12.0" height="16.0" rx="1" fill="#9ca3af" stroke="#1b1f24" stroke-width="1"/>
+<rect x="360.0" y="310.0" width="12.0" height="16.0" rx="1" fill="#9ca3af" stroke="#1b1f24" stroke-width="1"/>
+<rect x="372.0" y="260.0" width="12.0" height="308.8" rx="1" fill="#cbd5e1" stroke="#1b1f24" stroke-width="1.5"/>
+<rect x="384.0" y="508.8" width="80.0" height="166.0" rx="4" fill="#f1f5f9" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="424.0" y="536.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#1b1f24">pipette</text>
+<text x="424.0" y="555.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#1b1f24">on its</text>
+<text x="424.0" y="574.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#1b1f24">Z axis</text>
+<text x="366.0" y="410.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#4b5563">carriage</text>
+<text x="366.0" y="427.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#4b5563">plate</text>
+<rect x="436.0" y="674.8" width="12.0" height="18.0" rx="1" fill="#94a3b8" stroke="#1b1f24" stroke-width="1"/>
+<path d="M436.0,692.8 L440.0,739.8 L444.0,739.8 L448.0,692.8 Z" stroke="#1b1f24" stroke-width="1.2" fill="#e0f2fe"/>
+<rect x="382.0" y="714.8" width="120.0" height="34.0" rx="3" fill="#dbeafe" stroke="#1b1f24" stroke-width="1.2"/>
+<text x="508.0" y="738.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">tip rack</text>
+<g transform="rotate(-2.0 340 300)" opacity="0.6"><rect x="372.0" y="260.0" width="12" height="308.8" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="5 4"/><rect x="384.0" y="508.8" width="80.0" height="184.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="5 4"/></g>
+<line x1="357.0" y1="732.8" x2="357.0" y2="647.8" stroke="#1d4ed8" stroke-width="4" marker-end="url(#arr)"/>
+<text x="347.0" y="680.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="bold" text-anchor="end" fill="#1d4ed8">push back</text>
+<text x="347.0" y="699.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="bold" text-anchor="end" fill="#1d4ed8">from the tips</text>
+<line x1="240.0" y1="300.0" x2="240.0" y2="692.8" stroke="#1b1f24" stroke-width="1.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+<line x1="232.0" y1="300.0" x2="316.0" y2="300.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="232.0" y1="692.8" x2="342.0" y2="692.8" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="228.0" y="486.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="20" font-weight="bold" text-anchor="end" fill="#1b1f24">about 490 mm</text>
+<text x="228.0" y="508.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#4b5563">beam to nozzle, from the CAD</text>
+<line x1="360.0" y1="236.0" x2="442.0" y2="236.0" stroke="#1b1f24" stroke-width="1.2" marker-end="url(#arr)" marker-start="url(#arr)"/>
+<line x1="442.0" y1="230.0" x2="442.0" y2="504.8" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="360.0" y1="230.0" x2="360.0" y2="260.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="401.0" y="228.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#1b1f24">102.5 mm</text>
+<path d="M315.4,232.3 A 72 72 0 0 0 270.5,281.4" stroke="#b91c1c" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<text x="262.5" y="263.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="bold" text-anchor="end" fill="#b91c1c">small turn</text>
+<text x="262.5" y="282.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="bold" text-anchor="end" fill="#b91c1c">at the beam</text>
+<line x1="454.0" y1="683.8" x2="512.0" y2="683.8" stroke="#b91c1c" stroke-width="3" marker-end="url(#arr)"/>
+<text x="520.0" y="670.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="start" fill="#b91c1c">sideways shift</text>
+<text x="520.0" y="689.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="start" fill="#b91c1c">at the tips</text>
+<text x="40.0" y="122.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">As drawn now: tall beam, raised for a tool dock</text>
+<rect x="940.0" y="260.0" width="40.0" height="80.0" rx="2" fill="#e5e7eb" stroke="#1b1f24" stroke-width="2"/>
+<rect x="944.0" y="264.0" width="32.0" height="72.0" rx="1" fill="#ffffff" stroke="#1b1f24" stroke-width="1"/>
+<text x="930.0" y="352.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#1b1f24">beam</text>
+<rect x="980.0" y="274.0" width="12.0" height="16.0" rx="1" fill="#9ca3af" stroke="#1b1f24" stroke-width="1"/>
+<rect x="980.0" y="310.0" width="12.0" height="16.0" rx="1" fill="#9ca3af" stroke="#1b1f24" stroke-width="1"/>
+<rect x="992.0" y="260.0" width="12.0" height="180.8" rx="1" fill="#cbd5e1" stroke="#1b1f24" stroke-width="1.5"/>
+<rect x="1004.0" y="380.8" width="80.0" height="166.0" rx="4" fill="#f1f5f9" stroke="#1b1f24" stroke-width="1.5"/>
+<text x="1044.0" y="408.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#1b1f24">pipette</text>
+<text x="1044.0" y="427.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#1b1f24">on its</text>
+<text x="1044.0" y="446.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#1b1f24">Z axis</text>
+<text x="986.0" y="410.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#4b5563">carriage</text>
+<text x="986.0" y="427.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#4b5563">plate</text>
+<rect x="1056.0" y="546.8" width="12.0" height="18.0" rx="1" fill="#94a3b8" stroke="#1b1f24" stroke-width="1"/>
+<path d="M1056.0,564.8 L1060.0,611.8 L1064.0,611.8 L1068.0,564.8 Z" stroke="#1b1f24" stroke-width="1.2" fill="#e0f2fe"/>
+<rect x="1002.0" y="586.8" width="120.0" height="34.0" rx="3" fill="#dbeafe" stroke="#1b1f24" stroke-width="1.2"/>
+<text x="1128.0" y="610.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">tip rack</text>
+<g transform="rotate(-2.0 960 300)" opacity="0.6"><rect x="992.0" y="260.0" width="12" height="180.8" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="5 4"/><rect x="1004.0" y="380.8" width="80.0" height="184.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="5 4"/></g>
+<line x1="977.0" y1="604.8" x2="977.0" y2="519.8" stroke="#1d4ed8" stroke-width="4" marker-end="url(#arr)"/>
+<text x="967.0" y="552.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="bold" text-anchor="end" fill="#1d4ed8">push back</text>
+<text x="967.0" y="571.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="bold" text-anchor="end" fill="#1d4ed8">from the tips</text>
+<line x1="860.0" y1="300.0" x2="860.0" y2="564.8" stroke="#1b1f24" stroke-width="1.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+<line x1="852.0" y1="300.0" x2="936.0" y2="300.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="852.0" y1="564.8" x2="962.0" y2="564.8" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="848.0" y="422.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="20" font-weight="bold" text-anchor="end" fill="#1b1f24">shorter</text>
+<text x="848.0" y="444.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#4b5563">not yet drawn</text>
+<line x1="980.0" y1="236.0" x2="1062.0" y2="236.0" stroke="#1b1f24" stroke-width="1.2" marker-end="url(#arr)" marker-start="url(#arr)"/>
+<line x1="1062.0" y1="230.0" x2="1062.0" y2="376.8" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="980.0" y1="230.0" x2="980.0" y2="260.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="1021.0" y="228.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#1b1f24">102.5 mm</text>
+<path d="M935.4,232.3 A 72 72 0 0 0 890.5,281.4" stroke="#b91c1c" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+<text x="882.5" y="263.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="bold" text-anchor="end" fill="#b91c1c">small turn</text>
+<text x="882.5" y="282.4" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="bold" text-anchor="end" fill="#b91c1c">at the beam</text>
+<line x1="1074.0" y1="555.8" x2="1108.0" y2="555.8" stroke="#b91c1c" stroke-width="3" marker-end="url(#arr)"/>
+<text x="1116.0" y="542.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="start" fill="#b91c1c">smaller</text>
+<text x="1116.0" y="561.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="bold" text-anchor="start" fill="#b91c1c">shift</text>
+<text x="660.0" y="122.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="19" font-weight="bold" text-anchor="start" fill="#1b1f24">Short redraw: the next CAD task</text>
+<text x="660.0" y="144.0" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#4b5563">drawn at the 331 mm of earlier revisions, whose beam was 145 mm lower</text>
+<line x1="640.0" y1="110.0" x2="640.0" y2="762.8" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="1200.0" y="772.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#4b5563" font-style="italic">The turn is exaggerated for clarity (dashed red).</text>
+<rect x="40.0" y="797.8" width="1160.0" height="170.0" rx="6" fill="#fef3c7" stroke="#1b1f24" stroke-width="1.2"/>
+<text x="60.0" y="827.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="18" font-weight="bold" text-anchor="start" fill="#1b1f24">Calculated sideways shift at the nozzle on the tall gantry</text>
+<text x="60.0" y="849.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#4b5563">Hand formulas with estimated joint, rail and belt stiffness. No finite-element analysis. Nothing measured.</text>
+<text x="60.0" y="887.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="21" font-weight="bold" text-anchor="start" fill="#1b1f24">0.26 mm at 120 N</text>
+<text x="60.0" y="909.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">the assumed eight-tip force</text>
+<text x="440.0" y="887.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="21" font-weight="bold" text-anchor="start" fill="#1b1f24">0.32 mm at 150 N</text>
+<text x="440.0" y="909.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">the design load</text>
+<text x="820.0" y="887.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="21" font-weight="bold" text-anchor="start" fill="#1b1f24">about 0.53 mm at 250 N</text>
+<text x="820.0" y="909.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">over the 0.5 mm limit</text>
+<text x="60.0" y="945.8" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1b1f24">Design rule 0.4 mm; limit 0.5 mm (never derived). Shift = turn at the beam x drop to the nozzle. The short redraw's figure is not yet calculated.</text><text x="28" y="999" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#4b5563">LH-1 is a design. Nothing is built or measured.</text></svg>
