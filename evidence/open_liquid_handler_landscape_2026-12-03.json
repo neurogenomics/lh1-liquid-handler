@@ -1,0 +1,1799 @@
+{
+ "generated": "2026-12-03",
+ "status": "complete; nf = not found. Source numbers refer to the 'sources' map in this file (all seen 2026-12-03).",
+ "fields": [
+  "name",
+  "who_where_when",
+  "repository",
+  "documentation",
+  "paper_doi",
+  "licence_hardware",
+  "licence_software",
+  "design_files",
+  "bom_with_prices",
+  "assembly_guide",
+  "motion_platform",
+  "drive_and_guidance",
+  "frame_enclosure",
+  "work_area_plate_positions",
+  "z_travel",
+  "pipetting_technology",
+  "pipetting_reason",
+  "channels_volume_range",
+  "tip_attach_eject_forces",
+  "tool_changing",
+  "modules",
+  "controller_firmware_software",
+  "cost_stated",
+  "accuracy_precision",
+  "build_evidence",
+  "liveness",
+  "lessons_failures",
+  "sources"
+ ],
+ "projects": [
+  {
+   "name": "Open Liquid Handler (OLH/OSLHS), Duke",
+   "who_where_when": "Golas, Gill, Wardlow, Baydush, Linzbach, Chory; Duke BME (Chory Lab) with Festo USA (3 of 6 authors); preprint 2026-03-03",
+   "repository": "github.com/chory-lab/oslhs; chory-lab/plr-turbidostat; chory-lab/olh-pylabrobot (code only)",
+   "documentation": "nf",
+   "paper_doi": "10.64898/2026.03.02.709168 (bioRxiv, not peer reviewed)",
+   "licence_hardware": "nf (build package unreleased)",
+   "licence_software": "olh-pylabrobot MIT; oslhs and plr-turbidostat no licence; Festo gateway/configurator dependencies private",
+   "design_files": "Not public as of 2026-12-03; CAD/BOM/wiring promised on final publication",
+   "bom_with_prices": "Promised, not public",
+   "assembly_guide": "Exists (used for replica), not public",
+   "motion_platform": "Own gantry from industrial OEM parts (Festo, Maytec profile)",
+   "drive_and_guidance": "X guide rail + linear actuator; Y ball-screw axis; two ball-screw Z slides (pipettor ZP, gripper ZG 200 mm); Festo CMMT-ST drives over Modbus TCP",
+   "frame_enclosure": "Fully enclosed; wet deck separate from electronics cabinet; ~600x600 mm footprint",
+   "work_area_plate_positions": "Pipetting 550x520 mm, gripper 550x550 mm; positions count nf (turbidostat deck: 2 culture, 4 media plates, 2 tip racks, reader, washers per code)",
+   "z_travel": "Gripper 200 mm; pipettor nf",
+   "pipetting_technology": "Pneumatic 8-channel head: Festo PGVA pressure/vacuum generator + per-channel VAEM valves; volume by valve opening time",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "8; calibrated dispense 20-100 uL, aspirate 20-200 uL",
+   "tip_attach_eject_forces": "Festo-compatible 1000 uL tips; ~1 s timed push, seated-depth check; single eject actuation; forces nf; torque-probe rack autocalibration",
+   "tool_changing": "No; two fixed tools on separate Z",
+   "modules": "Parallel gripper; Byonoy Absorbance 96 reader; tip washer (Agrowtek pumps, bleach/water)",
+   "controller_firmware_software": "Festo drives, CPX-E remote I/O, safety relay/e-stops; gRPC server; PyLabRobot",
+   "cost_stated": "Parts 'under $40,000' (USD, 2026; scope nf)",
+   "accuracy_precision": "MAE 4.05 uL vs 7.17 uL manual P1000 (resazurin absorbance, 20-200 uL); reused washed tips 4.14 uL",
+   "build_evidence": "2 machines; replica by two lab members in ~1-1.5 weeks",
+   "liveness": "oslhs pushed 2026-12-02; plr-turbidostat 2 stars",
+   "lessons_failures": "Alignment, backlash, vibration, cable drag, tip pickup reliability; cable routing needs finesse; per-machine tool offsets; X compliance at rim contact",
+   "sources": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Opentrons OT-One",
+   "who_where_when": "Opentrons, Brooklyn; 2015 (Kickstarter)",
+   "repository": "github.com/Opentrons/otone_hardware",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "Apache-2.0",
+   "licence_software": "Apache-2.0",
+   "design_files": "DXF (laser-cut), STL; no STEP/native CAD",
+   "bom_with_prices": "xls BOM; prices nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Own gantry",
+   "drive_and_guidance": "Belts on X/Y (belt clips); guidance nf",
+   "frame_enclosure": "Laser-cut panels",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Actuated bought hand pipettes (many brands incl. multichannel)",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "Camera mount; cold deck STL",
+   "controller_firmware_software": "Smoothieboard + Raspberry Pi (SECONDARY)",
+   "cost_stated": "$2,000 Kickstarter / $3,000 (SECONDARY)",
+   "accuracy_precision": "nf",
+   "build_evidence": "Commercial product; NTNU hackerspace 2024",
+   "liveness": "Last commit 2018-05-23; 56 stars, 24 forks",
+   "lessons_failures": "nf",
+   "sources": [
+    101,
+    106,
+    107,
+    130
+   ]
+  },
+  {
+   "name": "Opentrons OT-2",
+   "who_where_when": "Opentrons; 2018",
+   "repository": "github.com/Opentrons/ot2 (reference model, PCBs, deck DXF); software Opentrons/opentrons",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "No licence file",
+   "licence_software": "Apache-2.0",
+   "design_files": "Reference-model STEP/STL, EAGLE PCBs, deck DXF; no mechanical CAD of gantry/pipettes",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Commercial own gantry (closed mechanics)",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "Polycarbonate enclosure",
+   "work_area_plate_positions": "11 SBS slots + trash",
+   "z_travel": "nf",
+   "pipetting_technology": "Own electronic pipettes",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "1 or 8; 1-1000 uL",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "nf",
+   "accuracy_precision": "P20 +/-15% at 1 uL; P300 +/-4% at 20 uL; P1000 +/-2% at 100 uL",
+   "build_evidence": "nf",
+   "liveness": "ot2 repo last commit 2018-05-09",
+   "lessons_failures": "nf",
+   "sources": [
+    102,
+    103,
+    105,
+    106
+   ]
+  },
+  {
+   "name": "Opentrons Flex",
+   "who_where_when": "Opentrons; 2023",
+   "repository": "nf",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "Not open hardware: no CAD/PCB files published",
+   "licence_software": "Apache-2.0 (most repos)",
+   "design_files": "None",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "nf",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "nf",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "nf",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    103,
+    104
+   ]
+  },
+  {
+   "name": "Sidekick",
+   "who_where_when": "Keesey, LeSuer, Schrier; Fordham/SUNY Brockport; 2022",
+   "repository": "github.com/rodolfokeesey/Liquid-Handler",
+   "documentation": "nf",
+   "paper_doi": "10.1016/j.ohx.2022.e00319",
+   "licence_hardware": "CERN-OHL-S v2",
+   "licence_software": "nf",
+   "design_files": "F3D, STEP, STL, Fritzing",
+   "bom_with_prices": "Yes (Feb 2022)",
+   "assembly_guide": "Yes (PDF)",
+   "motion_platform": "Own parallel four-bar arm (not Cartesian)",
+   "drive_and_guidance": "NEMA17 pancake steppers, TMC2209; printed arms",
+   "frame_enclosure": "Printed, open",
+   "work_area_plate_positions": "131x176.5 mm reach; 1 SBS plate",
+   "z_travel": "None",
+   "pipetting_technology": "4 Lee Co. LPM solenoid micropumps, dispense only",
+   "pipetting_reason": "No calibration, cost; rejected pipettes (cost, calibration, Z), peristaltic, syringes",
+   "channels_volume_range": "4 pumps; 10 uL steps",
+   "tip_attach_eject_forces": "No tips",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "RPi Pico, MicroPython, own G-code",
+   "cost_stated": "US$710 (2022)",
+   "accuracy_precision": "10 uL x20: means 9.5-12.0 uL; 80-350 uL 0.6-2.1% error",
+   "build_evidence": "2 units by authors",
+   "liveness": "Last commit 2023-02-06; 32 stars",
+   "lessons_failures": "Servo backlash >3 mm; driver overheating; PLA slip; no aspiration",
+   "sources": [
+    201,
+    202
+   ]
+  },
+  {
+   "name": "OTTO",
+   "who_where_when": "Florian et al.; Vanderbilt; 2020",
+   "repository": "github.com/DrD-Flo/OTTO; openliquidhandler.com",
+   "documentation": "nf",
+   "paper_doi": "10.1038/s41598-020-70465-5",
+   "licence_hardware": "MIT (repo)",
+   "licence_software": "MIT",
+   "design_files": "STEP, STL; Fusion 360 viewer",
+   "bom_with_prices": "Yes (2020-07-01)",
+   "assembly_guide": "Yes (online)",
+   "motion_platform": "Own gantry (OpenBuilds)",
+   "drive_and_guidance": "X belt; Y, Z 8 mm lead screws; OpenBuilds rails/carriages",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf (X 300 mm)",
+   "pipetting_technology": "Bought manual pipette (Eppendorf Research 2100) pressed by captive linear stepper",
+   "pipetting_reason": "Custom motorised pipette 'expensive and requires special tools'",
+   "channels_volume_range": "1",
+   "tip_attach_eject_forces": "Spring floating head + switch; through-beam alignment sensors; remover; forces nf",
+   "tool_changing": "Manual pipette swap",
+   "modules": "nf",
+   "controller_firmware_software": "Arduino Due, TMC2660, custom G-code, Python GUI",
+   "cost_stated": "~$1,500 (2020)",
+   "accuracy_precision": "2.5% at 5 uL; X 320 um",
+   "build_evidence": "nf",
+   "liveness": "Last push 2023-09-20; 33 stars",
+   "lessons_failures": "Belt stretch -> lead screws; tip loading fails at 500 um error",
+   "sources": [
+    203,
+    204
+   ]
+  },
+  {
+   "name": "FINDUS",
+   "who_where_when": "Barthels et al.; Mainz; 2019/2020",
+   "repository": "nf",
+   "documentation": "nf",
+   "paper_doi": "10.1177/2472630319877374",
+   "licence_hardware": "nf",
+   "licence_software": "nf",
+   "design_files": "Stated available; location nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "nf",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "nf",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "Arduino, ESP8266, Python (keywords)",
+   "cost_stated": "<$400",
+   "accuracy_precision": "Relative error <0.3% (abstract)",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    205
+   ]
+  },
+  {
+   "name": "EvoBot",
+   "who_where_when": "Faiña, Nejati, Stoy; ITU Copenhagen; 2017/2020",
+   "repository": "bitbucket.org/afaina/evobliss-hardware",
+   "documentation": "nf",
+   "paper_doi": "10.3390/app10030814; 10.1177/2472630316689285",
+   "licence_hardware": "nf",
+   "licence_software": "nf",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Own gantry",
+   "drive_and_guidance": "V-slot wheels, belts fixed to profiles; <0.1 mm repeatability",
+   "frame_enclosure": "Aluminium profile 600x400x600, open",
+   "work_area_plate_positions": "300x200 mm stroke",
+   "z_travel": "Syringe module 78 mm stroke",
+   "pipetting_technology": "Pharmacy syringes 1/5/20 mL with needles",
+   "pipetting_reason": "Wide range, low cost",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "Manual module hooks, up to 11",
+   "modules": "OCT, cameras, pH, dispenser",
+   "controller_firmware_software": "Arduino Mega/RAMPS, modified Marlin, RPi",
+   "cost_stated": "<$500; $100/module",
+   "accuracy_precision": "Within ISO 8655 (chart), n=30",
+   "build_evidence": "7 units",
+   "liveness": "nf",
+   "lessons_failures": "Modularity cost; programming hard; syringe-size jams",
+   "sources": [
+    207,
+    208
+   ]
+  },
+  {
+   "name": "OpenLH",
+   "who_where_when": "Gome et al.; IDC Herzliya; 2019",
+   "repository": "github.com/idc-milab/openlh; Instructables",
+   "documentation": "nf",
+   "paper_doi": "10.1145/3294109.3295619",
+   "licence_hardware": "No licence",
+   "licence_software": "nf",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Bought robot arm (uArm Swift Pro)",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Syringe on C-beam actuator via tubing to pipette shaft",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "1; 200 uL tips",
+   "tip_attach_eject_forces": "Arm servo ejects",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "Arm Marlin, syringe as extruder; Python/Blockly",
+   "cost_stated": "<US$1,000",
+   "accuracy_precision": "~0.15 uL SE",
+   "build_evidence": "nf",
+   "liveness": "Last push 2024-06-20; 27 stars",
+   "lessons_failures": "nf",
+   "sources": [
+    209,
+    210
+   ]
+  },
+  {
+   "name": "BioCloneBot",
+   "who_where_when": "Wells et al.; Concordia; 2024",
+   "repository": "github.com/KoaCWells/BioCloneBot; OSF qdp7v",
+   "documentation": "nf",
+   "paper_doi": "10.1016/j.ohx.2024.e00516",
+   "licence_hardware": "GPL-3.0",
+   "licence_software": "GPL-3.0",
+   "design_files": "SolidWorks, 1 STEP",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Converted Creality Ender 3 Pro + Ender Xtender 400",
+   "drive_and_guidance": "Stock belts/wheels on extrusion; moving bed",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "400x400 bed; 4 or 6 slots (inconsistent)",
+   "z_travel": "135 mm",
+   "pipetting_technology": "Custom syringe pump, Hamilton 50/250 uL",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "1; 1-200 uL tested",
+   "tip_attach_eject_forces": "Epoxied tip adapter; spring ejector; forces nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "MKS Gen L, TMC2209, custom firmware (Marlin rejected); C# GUI",
+   "cost_stated": "CA$1,576.99",
+   "accuracy_precision": "1 uL 5%/CV 11.2%; 20 uL 1.05%/0.97%; 200 uL 0.95%/0.32%",
+   "build_evidence": "nf",
+   "liveness": "Last commit 2023-10-09; 2 stars",
+   "lessons_failures": "PLA seals; drying syringes; slow stepping",
+   "sources": [
+    211,
+    212
+   ]
+  },
+  {
+   "name": "OpenWorkstation",
+   "who_where_when": "Eggert et al.; QUT; 2020",
+   "repository": "github.com/SebastianEggert/OpenWorkstation_hardware; Zenodo 3986643",
+   "documentation": "nf",
+   "paper_doi": "10.1016/j.ohx.2020.e00152",
+   "licence_hardware": "CC BY-SA 4.0",
+   "licence_software": "nf",
+   "design_files": "SolidWorks, STEP, STL",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Own modular OpenBuilds stages",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Bought OT-One S Hood with positive-displacement pipettes",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "1 or 8; 1-1000 uL",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "Storage, UV crosslinker, Peltier",
+   "controller_firmware_software": "Smoothieboard, RPi, Opentrons API",
+   "cost_stated": "$900 base + $4,070 pipetting",
+   "accuracy_precision": "Tip X error 67+/-38 um (ISO 230-2)",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    213,
+    214
+   ]
+  },
+  {
+   "name": "MULA",
+   "who_where_when": "Richter et al.; TU Munich; 2024",
+   "repository": "Mendeley Data 10.17632/3m3t4f9ft3",
+   "documentation": "nf",
+   "paper_doi": "10.1016/j.ohx.2024.e00581",
+   "licence_hardware": "CC BY-NC 3.0",
+   "licence_software": "nf",
+   "design_files": "Fusion 360, STEP, STL, 3MF",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Own gantry",
+   "drive_and_guidance": "2040 V-slot wheels; belts; Z 3:1 gearbox",
+   "frame_enclosure": "800x600x600, open",
+   "work_area_plate_positions": "56x41x10 cm",
+   "z_travel": "Firmware 75 mm",
+   "pipetting_technology": "Hamilton gastight syringe with needles",
+   "pipetting_reason": "Septa, organic solvents",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "BTT Octopus, Marlin",
+   "cost_stated": "EUR 676.83",
+   "accuracy_precision": "ISO 8655 at 100-1000 uL",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    206
+   ]
+  },
+  {
+   "name": "Arizona/Stanford DIY STEM robot",
+   "who_where_when": "Li, Lam ... Riedel-Kruse; 2022",
+   "repository": "nf",
+   "documentation": "nf",
+   "paper_doi": "PLoS One 17:e0275688",
+   "licence_hardware": "nf",
+   "licence_software": "nf",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Own acrylic gantry, DC motors rack-pinion",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "5.2 cm",
+   "pipetting_technology": "1 mL syringe + tip",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "~$150",
+   "accuracy_precision": "50+/-10 uL",
+   "build_evidence": "5 units",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    215
+   ]
+  },
+  {
+   "name": "Pipettin' bot / Open Lab Automata",
+   "who_where_when": "N. & F. Méndez et al.; Buenos Aires; 2020-",
+   "repository": "gitlab.com/open-la/pipettin-bot",
+   "documentation": "docs.openlabautomata.xyz",
+   "paper_doi": "nf",
+   "licence_hardware": "CERN-OHL-S (OSHWA AR000004)",
+   "licence_software": "AGPL-3.0",
+   "design_files": "FreeCAD native, STL, STEP, OpenSCAD",
+   "bom_with_prices": "Yes, GitBuilding CSV (ARS)",
+   "assembly_guide": "Yes",
+   "motion_platform": "Own gantry",
+   "drive_and_guidance": "2020 V-slot wheels, GT2 belts",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "480x200x290 mm; 6 SBS (MK3.3), 12 (MK4 preview)",
+   "z_travel": "nf",
+   "pipetting_technology": "Bought Gilson pipettes or own micropipette; multichannel tool",
+   "pipetting_reason": "Cheaper parts, reuse existing micropipettes",
+   "channels_volume_range": "2-1000 uL own pipette",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "Yes, E3D/Jubilee compatible",
+   "modules": "Gripper, thermal block, centrifuge, shaker",
+   "controller_firmware_software": "Klipper fork (earlier GRBL)",
+   "cost_stated": "250-500 USD excl. pipettes",
+   "accuracy_precision": "Motion ~0.2 mm; +/-0.2 uL with 200 uL tips (method nf)",
+   "build_evidence": "Kits sold; 1-2 weeks build",
+   "liveness": "Active 2026-11-30",
+   "lessons_failures": "nf",
+   "sources": [
+    120,
+    121
+   ]
+  },
+  {
+   "name": "Jubilee",
+   "who_where_when": "J. Vasquez, Machine Agency, U Washington; 2019-",
+   "repository": "github.com/machineagency/jubilee; jubilee3d.com",
+   "documentation": "nf",
+   "paper_doi": "10.1145/3313831.3376425",
+   "licence_hardware": "CC BY 4.0",
+   "licence_software": "nf",
+   "design_files": "SolidWorks, STEP, STL, DXF, PDFs",
+   "bom_with_prices": "Wiki BOM",
+   "assembly_guide": "Yes",
+   "motion_platform": "Tool-changing CoreXY motion platform",
+   "drive_and_guidance": "Belts; MGN12 X rail; Z bed on 3 rails, T8 leadscrews",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "300x300x300 mm",
+   "z_travel": "nf",
+   "pipetting_technology": "nf",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "Yes, kinematic, E3D-compatible plates",
+   "modules": "nf",
+   "controller_firmware_software": "Duet, RepRapFirmware",
+   "cost_stated": "~$1,350-1,400 self-sourced; kit $1,799.99",
+   "accuracy_precision": "Tool-change repeatability: no measured figure found",
+   "build_evidence": "nf",
+   "liveness": "631 stars; last commit 2023-01-05",
+   "lessons_failures": "nf",
+   "sources": [
+    108,
+    109,
+    112,
+    113,
+    114
+   ]
+  },
+  {
+   "name": "Science Jubilee",
+   "who_where_when": "Machine Agency + Pozzo group, U Washington; 2023-",
+   "repository": "github.com/machineagency/science-jubilee",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "nf",
+   "licence_software": "MIT",
+   "design_files": "SolidWorks, F3D, STEP, STL, KiCad",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Jubilee",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "Up to 6 microplates",
+   "z_travel": "nf",
+   "pipetting_technology": "Bought OT-2 electronic pipette on tool plate; syringe tools",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "Flexure + endstop; force nf",
+   "tool_changing": "Yes",
+   "modules": "Cameras, spectral sensor, pumps",
+   "controller_firmware_software": "nf",
+   "cost_stated": "nf",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "Last commit 2026-02-27; 48 stars",
+   "lessons_failures": "Crashes expected; OT-2 pipettes advised against (cost, features)",
+   "sources": [
+    110,
+    111,
+    129
+   ]
+  },
+  {
+   "name": "E3D ToolChanger & Motion System",
+   "who_where_when": "nf",
+   "repository": "github.com/e3donline/ToolChanger",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "GPL-3.0",
+   "licence_software": "nf",
+   "design_files": "STEP, STL",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "nf",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "nf",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "Yes; '5 um' (SECONDARY)",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "nf",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "Discontinued",
+   "lessons_failures": "nf",
+   "sources": [
+    115,
+    116,
+    117
+   ]
+  },
+  {
+   "name": "PHIL",
+   "who_where_when": "Dettinger et al.; ETH Zurich D-BSSE; 2022",
+   "repository": "github.com/CSDGroup/PHIL",
+   "documentation": "nf",
+   "paper_doi": "10.1038/s41467-022-30643-7",
+   "licence_hardware": "MIT",
+   "licence_software": "nf",
+   "design_files": "STL, DWG, EAGLE",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Own 5-bar arm",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "45 mm",
+   "pipetting_technology": "Printed peristaltic pumps, steel pipets",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "1-10; 10-1000 uL",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "<$600",
+   "accuracy_precision": "10 uL -> 7-11; 100 -> 98-101",
+   "build_evidence": "5 students built units",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    118,
+    119
+   ]
+  },
+  {
+   "name": "Digital Pipette v1/v2",
+   "who_where_when": "Yoshikawa ... Aspuru-Guzik; Toronto; 2023/2025",
+   "repository": "github.com/ac-rad/digital-pipette; -v2",
+   "documentation": "nf",
+   "paper_doi": "10.1039/D3DD00115F; 10.1039/D5DD00336A",
+   "licence_hardware": "CC BY 4.0 (v1)",
+   "licence_software": "nf",
+   "design_files": "F3D, STL",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Robot arm gripper (also Jubilee)",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Actuonix linear actuator + syringe",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "<$200 / <$300 (SECONDARY)",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    122,
+    123,
+    124,
+    129
+   ]
+  },
+  {
+   "name": "Baden Biropette",
+   "who_where_when": "nf",
+   "repository": "nf",
+   "documentation": "nf",
+   "paper_doi": "10.1371/journal.pbio.1002086",
+   "licence_hardware": "nf",
+   "licence_software": "nf",
+   "design_files": "OpenSCAD",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "nf",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Hand-held membrane pipette",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "nf",
+   "accuracy_precision": "+/-2-10 uL",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    125
+   ]
+  },
+  {
+   "name": "Poseidon",
+   "who_where_when": "Pachter lab, Caltech; 2019",
+   "repository": "github.com/pachterlab/poseidon",
+   "documentation": "nf",
+   "paper_doi": "10.1038/s41598-019-48815-9",
+   "licence_hardware": "BSD-2-Clause",
+   "licence_software": "nf",
+   "design_files": "F3D, STEP, IGES, STL",
+   "bom_with_prices": "Yes",
+   "assembly_guide": "nf",
+   "motion_platform": "nf",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Syringe pumps",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "<$400 (microscope + 3 pumps)",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "259 stars",
+   "lessons_failures": "nf",
+   "sources": [
+    126,
+    127
+   ]
+  },
+  {
+   "name": "fractionation",
+   "who_where_when": "nf",
+   "repository": "github.com/tlnagy/fractionation",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "nf",
+   "licence_software": "MIT",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Converted Ender 3 (Marlin)",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Continuous peristaltic pump",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "nf",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    216
+   ]
+  },
+  {
+   "name": "i3mega-pipettebot",
+   "who_where_when": "qte77; 2026",
+   "repository": "github.com/qte77/i3mega-pipettebot",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "nf",
+   "licence_software": "Apache-2.0",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Converted Anycubic i3 Mega (stock Marlin)",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "220x220 bed; 1 plate",
+   "z_travel": "nf",
+   "pipetting_technology": "Bought DLAB dPette+ electronic pipette over USB",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "~$150",
+   "accuracy_precision": "Not measured",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "Steps lost >300 g; moving bed with open plates",
+   "sources": [
+    217,
+    218
+   ]
+  },
+  {
+   "name": "PALH",
+   "who_where_when": "Naranbat, Phelps, Murphy, Tripathi; Brown University; 2025",
+   "repository": "nf",
+   "documentation": "nf",
+   "paper_doi": "10.1016/j.slast.2024.100239",
+   "licence_hardware": "nf",
+   "licence_software": "nf",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Converted 3D printer (Ender 3 per third-party README, SECONDARY)",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Single-channel pipette",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "~$400",
+   "accuracy_precision": "Comparable to manual for qPCR (1 pg-100 ng) and blood gDNA extraction",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    228,
+    306,
+    307
+   ]
+  },
+  {
+   "name": "Kopyl et al. (Monash)",
+   "who_where_when": "nf",
+   "repository": "nf",
+   "documentation": "nf",
+   "paper_doi": "10.1021/acs.jchemed.3c00855",
+   "licence_hardware": "nf",
+   "licence_software": "nf",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "3D printer (model nf)",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Manual pipettes",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "US$325",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    229
+   ]
+  },
+  {
+   "name": "AccessiLab",
+   "who_where_when": "nf",
+   "repository": "github.com/Sean-Obi/automated-micropipetting-system",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "nf",
+   "licence_software": "nf",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Modified Ender-3",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Actuonix-driven printed syringe pipette",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "GBP 483.53",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    224
+   ]
+  },
+  {
+   "name": "Steffens et al. 2017",
+   "who_where_when": "nf",
+   "repository": "nf",
+   "documentation": "nf",
+   "paper_doi": "10.1371/journal.pone.0179636",
+   "licence_hardware": "nf",
+   "licence_software": "nf",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Own OpenBeam frame",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Bought Labnet BioPette E 8-channel electronic pipette",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "nf",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    220
+   ]
+  },
+  {
+   "name": "Shirahata et al. 2026",
+   "who_where_when": "nf",
+   "repository": "github.com/Materials-Informatics-Group/pipette_robot",
+   "documentation": "nf",
+   "paper_doi": "10.1021/acsomega.6c05778",
+   "licence_hardware": "nf",
+   "licence_software": "nf",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "nf",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "8 x 5 mL syringes",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "US$250",
+   "accuracy_precision": "CV 0.7-1.4% at 1-5 mL",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    221
+   ]
+  },
+  {
+   "name": "Its-Triggy multi-channel-pipette",
+   "who_where_when": "nf",
+   "repository": "github.com/Its-Triggy/multi-channel-pipette",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "CERN-OHL-P",
+   "licence_software": "nf",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "nf",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "96-channel syringe array tool",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "nf",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    225
+   ]
+  },
+  {
+   "name": "liquid-handler-marlin",
+   "who_where_when": "GitHub user zlite; 2026 (affiliation nf)",
+   "repository": "github.com/zlite/liquid-handler-marlin",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "None declared",
+   "licence_software": "None declared at repo level; vendored Marlin GPL",
+   "design_files": "STEP + STL deck/reservoir generated by CadQuery scripts with verification.json",
+   "bom_with_prices": "Parts list without prices",
+   "assembly_guide": "Brief README instructions",
+   "motion_platform": "Converted Creality Ender 3 (V4.2.2 board)",
+   "drive_and_guidance": "Stock Ender 3 belts/lead screw; syringe axis: pancake stepper, 5 mm lead screw, MGN9 rail, limit switch",
+   "frame_enclosure": "Stock printer, open; moving bed",
+   "work_area_plate_positions": "235x235x250 stock; deck holds 1 SBS plate + reservoir",
+   "z_travel": "250 mm stock (machine)",
+   "pipetting_technology": "Syringe on fourth Marlin axis (A)",
+   "pipetting_reason": "Cheap; addresses cost/size/weight/complexity/homing problems of earlier conversions",
+   "channels_volume_range": "1; volume range nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "No",
+   "modules": "nf",
+   "controller_firmware_software": "Marlin bugfix-2.1.x (EXTRUDERS 0, A axis); M5Stack web teaching controller",
+   "cost_stated": "<US$250 including controller (2026)",
+   "accuracy_precision": "Not measured; 'should be good for +/- 10 microliters'",
+   "build_evidence": "1 machine by author; R6 firmware not flashed",
+   "liveness": "Last commit 2026-10-01; 1 star",
+   "lessons_failures": "No encoders; shared enable pin; 2.2 mm spill headspace on moving bed; endstop diagnostics",
+   "sources": [
+    301,
+    302,
+    303,
+    304
+   ]
+  },
+  {
+   "name": "Jubilee-drive (zlite)",
+   "who_where_when": "nf",
+   "repository": "github.com/zlite/Jubilee-drive",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "None",
+   "licence_software": "nf",
+   "design_files": "2 STL",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Jubilee tool",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Bought hand pipette (100-1000 uL) driven by captive linear stepper; keeps pipette's ejector",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "1",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "BOM <$40",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "Pushed 2026-05-28; 2 stars",
+   "lessons_failures": "nf",
+   "sources": [
+    305
+   ]
+  },
+  {
+   "name": "Jubilee 3D Automatic pipette tool (RicktheF22Raptor)",
+   "who_where_when": "nf",
+   "repository": "github.com/RicktheF22Raptor/jubilee-3D-Automatic-pipette-tool-",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "None",
+   "licence_software": "nf",
+   "design_files": "STL, JSON configs",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Jubilee tool",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Captive linear stepper on Thermo E1-ClipTip 125 uL tip cone; printed tip ejector",
+   "pipetting_reason": "Bring PALH capability to a more robust platform than a modified Ender",
+   "channels_volume_range": "1; up to 125 uL",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "Yes (Jubilee)",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "~$300 (per Jubilee-drive README, SECONDARY)",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "Pushed 2026-04-19; 4 stars",
+   "lessons_failures": "nf",
+   "sources": [
+    305,
+    306
+   ]
+  },
+  {
+   "name": "Baas & Saggiomo Ender3 syringe pump set",
+   "who_where_when": "Wageningen; 2021",
+   "repository": "nf",
+   "documentation": "nf",
+   "paper_doi": "10.1016/j.ohx.2021.e00219",
+   "licence_hardware": "nf",
+   "licence_software": "nf",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "Ender 3 kit rebuilt as pumps (not XY handler)",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "3 syringe pumps (10 mL)",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "~EUR 170",
+   "accuracy_precision": "Stable flow down to 5 uL/min",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    308
+   ]
+  },
+  {
+   "name": "dpette-usb-driver (open driver for bought DLAB electronic pipette)",
+   "who_where_when": "nf",
+   "repository": "github.com/Lambda-Biolab/dpette-usb-driver",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "nf",
+   "licence_software": "MIT",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "nf",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Driver for DLAB dPette/dPette+ (1- and 8-channel) over CP2102 USB-UART",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "Pipette ~$80-130 (2026-05-26, as stated)",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "Pushed 2026-08-19; 0 stars",
+   "lessons_failures": "nf",
+   "sources": [
+    309,
+    310
+   ]
+  },
+  {
+   "name": "picus2 (open driver for Sartorius Picus 2)",
+   "who_where_when": "nf",
+   "repository": "github.com/kelvinchow23/picus2",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "nf",
+   "licence_software": "None",
+   "design_files": "nf",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "nf",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "Driver for Sartorius Picus 2 over USB-CDC/Bluetooth",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "nf",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    311
+   ]
+  },
+  {
+   "name": "SO-101 syringe end effector (zlite/liquid-handler)",
+   "who_where_when": "nf",
+   "repository": "github.com/zlite/liquid-handler",
+   "documentation": "nf",
+   "paper_doi": "nf",
+   "licence_hardware": "nf",
+   "licence_software": "nf",
+   "design_files": "STL",
+   "bom_with_prices": "nf",
+   "assembly_guide": "nf",
+   "motion_platform": "LeRobot SO-101 arm ($299 assembled, as stated)",
+   "drive_and_guidance": "nf",
+   "frame_enclosure": "nf",
+   "work_area_plate_positions": "nf",
+   "z_travel": "nf",
+   "pipetting_technology": "10 mL syringe driven by arm's gripper servo",
+   "pipetting_reason": "nf",
+   "channels_volume_range": "nf",
+   "tip_attach_eject_forces": "nf",
+   "tool_changing": "nf",
+   "modules": "nf",
+   "controller_firmware_software": "nf",
+   "cost_stated": "nf",
+   "accuracy_precision": "nf",
+   "build_evidence": "nf",
+   "liveness": "nf",
+   "lessons_failures": "nf",
+   "sources": [
+    313
+   ]
+  }
+ ],
+ "platforms_part3": [
+  {
+   "platform": "Creality Ender-3 V3 SE (bed-slinger)",
+   "volume_mm": "220x220x250",
+   "price": "US$199 launch; $169-229 listings",
+   "firmware": "nf",
+   "guidance": "nf",
+   "sources": [
+    314
+   ],
+   "flag": "SECONDARY"
+  },
+  {
+   "platform": "Creality Ender 3 (classic, used in conversions)",
+   "volume_mm": "235x235x250",
+   "sources": [
+    302
+   ]
+  },
+  {
+   "platform": "Prusa CORE One+ (CoreXY, enclosed)",
+   "volume_mm": "250x220x270",
+   "price": "US$1,202.78 assembled / $925 kit (page also 'from $1,299')",
+   "firmware": "Open source",
+   "payload": "nf",
+   "sources": [
+    315
+   ]
+  },
+  {
+   "platform": "Prusa XL (CoreXY tool changer)",
+   "volume_mm": "360x360x360",
+   "tools": "up to 5",
+   "price": "3,610.18 five-head (currency uncertain)",
+   "repeatability": "not stated; sensor offset calibration",
+   "sources": [
+    316
+   ]
+  },
+  {
+   "platform": "Voron 2.4 (CoreXY flying gantry)",
+   "licence": "GPL-3.0",
+   "volume_mm": "nf (primary)",
+   "sources": [
+    317
+   ]
+  },
+  {
+   "platform": "RatRig V-Core 4 (CoreXY)",
+   "volume_mm": "300/400/500 cube",
+   "price": "~US$1,099-1,165; V4.1 EUR 1,009",
+   "firmware": "RatOS",
+   "sources": [
+    318
+   ],
+   "flag": "SECONDARY"
+  },
+  {
+   "platform": "Jubilee (tool changer)",
+   "volume_mm": "300x300x300",
+   "price": "~$1,350-1,400 self-sourced; kit $1,799.99",
+   "firmware": "Duet/RepRapFirmware",
+   "repeatability": "no measured figure",
+   "payload": "'non-loadbearing'",
+   "sources": [
+    108,
+    109,
+    114
+   ]
+  },
+  {
+   "platform": "E3D ToolChanger",
+   "status": "discontinued; GPL-3.0 files",
+   "repeatability": "5 um (SECONDARY)",
+   "sources": [
+    115,
+    116,
+    117
+   ]
+  },
+  {
+   "platform": "Shapeoko 5.1 Pro (CNC)",
+   "volume": "2x2 to 4x4 ft",
+   "guidance": "HG-15 rails, ball screws",
+   "price": "US$2,980-3,800",
+   "z_travel": "nf",
+   "sources": [
+    319
+   ],
+   "flag": "SECONDARY"
+  },
+  {
+   "platform": "Sienci LongMill MK2/2.5 (CNC)",
+   "volume_mm": "820x868 (30x30)",
+   "z_travel": "~125 mm",
+   "price": "~US$1,400-2,000",
+   "sources": [
+    320
+   ],
+   "flag": "SECONDARY"
+  }
+ ],
+ "sources": {
+  "1": {
+   "url": "https://www.biorxiv.org/content/10.64898/2026.03.02.709168v1.full-text",
+   "what_was_read": "https://www.biorxiv.org/content/10.64898/2026.03.02.709168v1.full-text - OLH preprint full text (affiliations, design, methods, results, availability)",
+   "secondary": false
+  },
+  "2": {
+   "url": "https://sciety.org/articles/activity/10.64898/2026.03.02.709168",
+   "what_was_read": "https://sciety.org/articles/activity/10.64898/2026.03.02.709168 - listing, version history, Arcadia Science evaluation note",
+   "secondary": false
+  },
+  "3": {
+   "url": "https://scholars.duke.edu/publication/1706565",
+   "what_was_read": "https://scholars.duke.edu/publication/1706565 - Duke record of the preprint",
+   "secondary": false
+  },
+  "4": {
+   "url": "https://github.com/chory-lab",
+   "what_was_read": "gh api users/chory-lab/repos and git trees of each repo - repo list, licences, file trees (no CAD/BOM present)",
+   "secondary": false
+  },
+  "5": {
+   "url": "https://github.com/chory-lab/oslhs",
+   "what_was_read": "gh api repos/chory-lab/oslhs: README.md, docs/tip_autocal.md, gateway/festo_configs/SETUP_NOTES.md, examples/duke/rig.toml",
+   "secondary": false
+  },
+  "6": {
+   "url": "https://github.com/chory-lab/plr-turbidostat",
+   "what_was_read": "gh api repos/chory-lab/plr-turbidostat: README.md, AGENT_NOTES.md, CHANGELOG.md, calibration.md, tree",
+   "secondary": false
+  },
+  "7": {
+   "url": "https://github.com/chory-lab/olh-pylabrobot",
+   "what_was_read": "gh api repos/chory-lab/olh-pylabrobot: metadata, README (PyLabRobot fork, MIT)",
+   "secondary": false
+  },
+  "8": {
+   "url": "https://github.com/chory-lab/festo-dev-fluid-control",
+   "what_was_read": "gh api repos/chory-lab/festo-dev-fluid-control: metadata, tree (fork of Festo-se/festo-dev-fluid-control)",
+   "secondary": false
+  },
+  "101": {
+   "url": "https://github.com/Opentrons/otone_hardware",
+   "what_was_read": "https://github.com/Opentrons/otone_hardware - gh metadata, README, tree",
+   "secondary": false
+  },
+  "102": {
+   "url": "https://github.com/Opentrons/ot2",
+   "what_was_read": "https://github.com/Opentrons/ot2 - gh metadata, README, tree",
+   "secondary": false
+  },
+  "103": {
+   "url": "https://github.com/Opentrons/opentrons",
+   "what_was_read": "https://github.com/Opentrons/opentrons and opentrons-modules - gh metadata, org search",
+   "secondary": false
+  },
+  "104": {
+   "url": "https://docs.opentrons.com/flex/open-source/",
+   "what_was_read": "https://docs.opentrons.com/flex/open-source/ - page read",
+   "secondary": false
+  },
+  "105": {
+   "url": "https://opentrons.com/robots/ot-2",
+   "what_was_read": "https://opentrons.com/robots/ot-2 - specifications page",
+   "secondary": false
+  },
+  "106": {
+   "url": "https://en.wikipedia.org/wiki/Opentrons",
+   "what_was_read": "https://en.wikipedia.org/wiki/Opentrons - SECONDARY (search snippet)",
+   "secondary": true
+  },
+  "107": {
+   "url": "https://medium.com/re-form/advancing-biology-with-an-open-source-robot-fb7d834f846a",
+   "what_was_read": "https://medium.com/re-form/advancing-biology-with-an-open-source-robot-fb7d834f846a - SECONDARY (snippet)",
+   "secondary": true
+  },
+  "108": {
+   "url": "https://github.com/machineagency/jubilee",
+   "what_was_read": "https://github.com/machineagency/jubilee - README, license.txt, CHANGELOG, tree",
+   "secondary": false
+  },
+  "109": {
+   "url": "https://jubilee3d.com/index.php?title=Specs",
+   "what_was_read": "https://jubilee3d.com/index.php?title=Specs - page read",
+   "secondary": false
+  },
+  "110": {
+   "url": "https://github.com/machineagency/science-jubilee",
+   "what_was_read": "https://github.com/machineagency/science-jubilee - README, docs (pipette_tool, syringe_tool, tool_crash_detection, new_user_guide), tree",
+   "secondary": false
+  },
+  "111": {
+   "url": "https://www.cei.washington.edu/recruiting-robots-for-materials-discovery/",
+   "what_was_read": "https://www.cei.washington.edu/recruiting-robots-for-materials-discovery/ - SECONDARY (snippet)",
+   "secondary": true
+  },
+  "112": {
+   "url": "https://doi.org/10.1145/3313831.3376425",
+   "what_was_read": "https://doi.org/10.1145/3313831.3376425 - citation only (403)",
+   "secondary": false
+  },
+  "113": {
+   "url": "https://hackaday.com/2019/11/14/jubilee-a-toolchanging-homage-to-3d-printer-hackers-everywhere",
+   "what_was_read": "https://hackaday.com/2019/11/14/jubilee-a-toolchanging-homage-to-3d-printer-hackers-everywhere - SECONDARY",
+   "secondary": true
+  },
+  "114": {
+   "url": "https://jubilee3d.github.io/faqs/e3d_toolplates.html",
+   "what_was_read": "https://jubilee3d.github.io/faqs/e3d_toolplates.html; https://filastruder.com/products/jubilee-motion-platform-kit - SECONDARY (snippets)",
+   "secondary": true
+  },
+  "115": {
+   "url": "https://github.com/e3donline/ToolChanger",
+   "what_was_read": "https://github.com/e3donline/ToolChanger - README, tree",
+   "secondary": false
+  },
+  "116": {
+   "url": "https://all3dp.com/4/e3d-discontinues-toolchanger-and-motion-system/",
+   "what_was_read": "https://all3dp.com/4/e3d-discontinues-toolchanger-and-motion-system/; tctmagazine.com - SECONDARY",
+   "secondary": true
+  },
+  "117": {
+   "url": "https://hackaday.com/2018/03/24/e3d-introduces-tool-changing-3d-printer",
+   "what_was_read": "https://hackaday.com/2018/03/24/e3d-introduces-tool-changing-3d-printer - SECONDARY",
+   "secondary": true
+  },
+  "118": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9151679/",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9151679/ - PHIL full text",
+   "secondary": false
+  },
+  "119": {
+   "url": "https://github.com/CSDGroup/PHIL",
+   "what_was_read": "https://github.com/CSDGroup/PHIL - README, LICENSE, tree",
+   "secondary": false
+  },
+  "120": {
+   "url": "https://gitlab.com/open-la/pipettin-bot",
+   "what_was_read": "https://gitlab.com/open-la/pipettin-bot - GitLab API README, tree, MK3 BOM CSV",
+   "secondary": false
+  },
+  "121": {
+   "url": "https://docs.openlabautomata.xyz/",
+   "what_was_read": "https://docs.openlabautomata.xyz/ - documentation",
+   "secondary": false
+  },
+  "122": {
+   "url": "https://github.com/ac-rad/digital-pipette",
+   "what_was_read": "https://github.com/ac-rad/digital-pipette - README, CITATION, tree",
+   "secondary": false
+  },
+  "123": {
+   "url": "https://github.com/ac-rad/digital-pipette-v2",
+   "what_was_read": "https://github.com/ac-rad/digital-pipette-v2 - README, tree",
+   "secondary": false
+  },
+  "124": {
+   "url": "https://pubs.rsc.org",
+   "what_was_read": "https://pubs.rsc.org (D3DD00115F; D5DD00336A) - SECONDARY abstract snippets (full text 403)",
+   "secondary": true
+  },
+  "125": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4368627/",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4368627/ - Open Labware paper, pipette section",
+   "secondary": false
+  },
+  "126": {
+   "url": "https://github.com/pachterlab/poseidon",
+   "what_was_read": "https://github.com/pachterlab/poseidon - README, tree",
+   "secondary": false
+  },
+  "127": {
+   "url": "https://www.nature.com/articles/s41598-019-48815-9",
+   "what_was_read": "https://www.nature.com/articles/s41598-019-48815-9 - SECONDARY (snippets; fetch blocked)",
+   "secondary": true
+  },
+  "128": {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4167991/",
+   "what_was_read": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4167991/ - SECONDARY (snippets)",
+   "secondary": true
+  },
+  "129": {
+   "url": "https://github.com/pozzo-research-group/digital_pipette_server",
+   "what_was_read": "https://github.com/pozzo-research-group/digital_pipette_server - repo description",
+   "secondary": false
+  },
+  "130": {
+   "url": "https://github.com/hackerspace-ntnu/ot-one-robot",
+   "what_was_read": "https://github.com/hackerspace-ntnu/ot-one-robot - metadata, tree",
+   "secondary": false
+  },
+  "201": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9168727",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9168727 - Sidekick full text",
+   "secondary": false
+  },
+  "202": {
+   "url": "https://github.com/rodolfokeesey/Liquid-Handler",
+   "what_was_read": "gh api repos/rodolfokeesey/Liquid-Handler - metadata, tree, README",
+   "secondary": false
+  },
+  "203": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7424513/",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7424513/ - OTTO full text",
+   "secondary": false
+  },
+  "204": {
+   "url": "https://github.com/DrD-Flo/OTTO",
+   "what_was_read": "gh api repos/DrD-Flo/OTTO - LICENSE, Mechanical.md, tree",
+   "secondary": false
+  },
+  "205": {
+   "url": "https://doi.org/10.1177/2472630319877374",
+   "what_was_read": "Semantic Scholar API record for DOI 10.1177/2472630319877374 - FINDUS abstract",
+   "secondary": false
+  },
+  "206": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421249/",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421249/ - MULA full text",
+   "secondary": false
+  },
+  "207": {
+   "url": "https://www.mdpi.com/2076-3417/10/3/814/htm",
+   "what_was_read": "https://www.mdpi.com/2076-3417/10/3/814/htm - EvoBot full text",
+   "secondary": false
+  },
+  "208": {
+   "url": "https://doi.org/10.1177/2472630316689285",
+   "what_was_read": "Semantic Scholar abstract, DOI 10.1177/2472630316689285 - EvoBot 2017",
+   "secondary": false
+  },
+  "209": {
+   "url": "https://runi.ac.il/media/pp5bftyk/openlh.pdf",
+   "what_was_read": "https://runi.ac.il/media/pp5bftyk/openlh.pdf - OpenLH paper",
+   "secondary": false
+  },
+  "210": {
+   "url": "https://github.com/idc-milab/openlh",
+   "what_was_read": "gh api repos/idc-milab/openlh - README, tree",
+   "secondary": false
+  },
+  "211": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10955647",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10955647 - BioCloneBot full text",
+   "secondary": false
+  },
+  "212": {
+   "url": "https://github.com/KoaCWells/BioCloneBot",
+   "what_was_read": "gh api repos/KoaCWells/BioCloneBot - README, tree",
+   "secondary": false
+  },
+  "213": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9041211",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9041211 - OpenWorkstation full text",
+   "secondary": false
+  },
+  "214": {
+   "url": "https://github.com/SebastianEggert/OpenWorkstation",
+   "what_was_read": "gh api repos/SebastianEggert/OpenWorkstation(_hardware)",
+   "secondary": false
+  },
+  "215": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9645590",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9645590 - Arizona/Stanford DIY robot",
+   "secondary": false
+  },
+  "216": {
+   "url": "https://github.com/tlnagy/fractionation",
+   "what_was_read": "gh api repos/tlnagy/fractionation - README",
+   "secondary": false
+  },
+  "217": {
+   "url": "https://github.com/qte77/i3mega-pipettebot",
+   "what_was_read": "gh api repos/qte77/i3mega-pipettebot - README, docs/hardware.md, 3d-parts.md, deck-layout.md, roadmap.md",
+   "secondary": false
+  },
+  "218": {
+   "url": "https://qte77.github.io/pipettebot-sub-150-pipetting-robot/",
+   "what_was_read": "https://qte77.github.io/pipettebot-sub-150-pipetting-robot/ - author write-up",
+   "secondary": false
+  },
+  "219": {
+   "url": "https://github.com/sampleride/sampleride",
+   "what_was_read": "gh api repos/sampleride/sampleride; users/sampleride/repos",
+   "secondary": false
+  },
+  "220": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5473567/",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5473567/ - Steffens 2017",
+   "secondary": false
+  },
+  "221": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13736979/",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13736979/ - Shirahata 2026",
+   "secondary": false
+  },
+  "222": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9041172",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9041172 - BioSamplr (Duke)",
+   "secondary": false
+  },
+  "223": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121357",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121357 - Gervasi 2021",
+   "secondary": false
+  },
+  "224": {
+   "url": "https://github.com/Sean-Obi/automated-micropipetting-system",
+   "what_was_read": "gh api repos/Sean-Obi/automated-micropipetting-system - README, docs/testing.md, tree",
+   "secondary": false
+  },
+  "225": {
+   "url": "https://github.com/Its-Triggy/multi-channel-pipette",
+   "what_was_read": "gh api repos/Its-Triggy/multi-channel-pipette - README, tree",
+   "secondary": false
+  },
+  "226": {
+   "url": "https://github.com/DevakC5/OpenPipette",
+   "what_was_read": "gh api repos/DevakC5/OpenPipette - README, tree",
+   "secondary": false
+  },
+  "227": {
+   "url": "https://github.com/kostasl/pipettingRobot",
+   "what_was_read": "gh api repos/kostasl/pipettingRobot - README",
+   "secondary": false
+  },
+  "228": {
+   "url": "https://library.kab.ac.ug/Record/doaj-art-97a06a6a27a74645a8e03a1865772323/Description",
+   "what_was_read": "https://library.kab.ac.ug/Record/doaj-art-97a06a6a27a74645a8e03a1865772323/Description - PALH abstract mirror, SECONDARY",
+   "secondary": true
+  },
+  "229": {
+   "url": "https://research.monash.edu/en/publications/automated-liquid-handler-from-a-3d-printer/",
+   "what_was_read": "https://research.monash.edu/en/publications/automated-liquid-handler-from-a-3d-printer/ - Kopyl record",
+   "secondary": false
+  },
+  "230": {
+   "url": "https://blogs.ncl.ac.uk/kengng/?p=1463",
+   "what_was_read": "https://blogs.ncl.ac.uk/kengng/?p=1463 - Ottomate autosampler, author blog",
+   "secondary": false
+  },
+  "232": {
+   "url": "https://github.com/ishandutta2007/Awesome-Laboratory-Automation-Robot-Pipetting-Systems",
+   "what_was_read": "gh api repos/ishandutta2007/Awesome-Laboratory-Automation-Robot-Pipetting-Systems/readme - SECONDARY (software only)",
+   "secondary": true
+  },
+  "233": {
+   "url": null,
+   "what_was_read": "web search summaries of iGEM pages (TU Darmstadt 2016 etc.) - SECONDARY (pages 403)",
+   "secondary": true
+  },
+  "235": {
+   "url": null,
+   "what_was_read": "gh api repository metadata (stars/forks/issues/last push) for repos listed, incl. qte77/so101-biolab-automation, zlite/liquid-handler",
+   "secondary": false
+  },
+  "301": {
+   "url": "https://github.com/zlite/liquid-handler-marlin",
+   "what_was_read": "gh api repos/zlite/liquid-handler-marlin - metadata, README.md, file tree, last commit",
+   "secondary": false
+  },
+  "302": {
+   "url": "https://github.com/zlite/liquid-handler-marlin",
+   "what_was_read": "gh api repos/zlite/liquid-handler-marlin contents: marlin/LIQUID_HANDLER_BUILD.md, AGENTS.md, marlin/Marlin/Configuration.h (selected defines)",
+   "secondary": false
+  },
+  "303": {
+   "url": "https://github.com/zlite/liquid-handler-marlin",
+   "what_was_read": "gh api repos/zlite/liquid-handler-marlin contents: cad/side-reservoir/README.md, LH_dimensions.json",
+   "secondary": false
+  },
+  "304": {
+   "url": "https://github.com/zlite/liquid-handler-marlin",
+   "what_was_read": "gh api repos/zlite/liquid-handler-marlin contents: m5stack-controller/README.md; artifacts/ file names",
+   "secondary": false
+  },
+  "305": {
+   "url": "https://github.com/zlite/Jubilee-drive",
+   "what_was_read": "gh api repos/zlite/Jubilee-drive - metadata, README.md, tree",
+   "secondary": false
+  },
+  "306": {
+   "url": "https://github.com/RicktheF22Raptor/jubilee-3D-Automatic-pipette-tool-",
+   "what_was_read": "gh api repos/RicktheF22Raptor/jubilee-3D-Automatic-pipette-tool- - metadata, README.md, tree",
+   "secondary": false
+  },
+  "307": {
+   "url": null,
+   "what_was_read": "web search summary for \"How to convert a 3D printer to a personal automated liquid handler\" - SECONDARY (PALH authors/affiliation Brown; Kopyl Ender 3 Pro detail)",
+   "secondary": true
+  },
+  "308": {
+   "url": "https://research.wur.nl/en/publications/ender3-3d-printer-kit-transformed-into-open-programmable-syringe-",
+   "what_was_read": "https://research.wur.nl/en/publications/ender3-3d-printer-kit-transformed-into-open-programmable-syringe- - Baas & Saggiomo record/abstract",
+   "secondary": false
+  },
+  "309": {
+   "url": "https://github.com/Lambda-Biolab/dpette-usb-driver",
+   "what_was_read": "gh api repos/Lambda-Biolab/dpette-usb-driver - metadata, README",
+   "secondary": false
+  },
+  "310": {
+   "url": "https://github.com/xg590/Learn_dPettePlus",
+   "what_was_read": "gh api repos/xg590/Learn_dPettePlus - metadata, README",
+   "secondary": false
+  },
+  "311": {
+   "url": "https://github.com/kelvinchow23/picus2",
+   "what_was_read": "gh api repos/kelvinchow23/picus2 - metadata, README",
+   "secondary": false
+  },
+  "312": {
+   "url": "https://github.com/Technoka/pipette",
+   "what_was_read": "gh api repos/Technoka/pipette - metadata (empty repository)",
+   "secondary": false
+  },
+  "313": {
+   "url": "https://github.com/zlite/liquid-handler",
+   "what_was_read": "gh api repos/zlite/liquid-handler - metadata, README, tree (SO-101 arm syringe end effector)",
+   "secondary": false
+  },
+  "314": {
+   "url": null,
+   "what_was_read": "Creality support/compare/store pages via web search summary (Ender-3 V3 SE) - SECONDARY",
+   "secondary": true
+  },
+  "315": {
+   "url": "https://www.prusa3d.com/product/prusa-core-one/",
+   "what_was_read": "https://www.prusa3d.com/product/prusa-core-one/ - product page read",
+   "secondary": false
+  },
+  "316": {
+   "url": "https://www.prusa3d.com/product/original-prusa-xl-assembled-5-toolhead-3d-printer/",
+   "what_was_read": "https://www.prusa3d.com/product/original-prusa-xl-assembled-5-toolhead-3d-printer/ - product page read",
+   "secondary": false
+  },
+  "317": {
+   "url": "https://docs.vorondesign.com/build/startup/",
+   "what_was_read": "gh api repos/VoronDesign/Voron-2 - metadata, README; https://docs.vorondesign.com/build/startup/ (no spec detail)",
+   "secondary": false
+  },
+  "318": {
+   "url": "https://ratrig.com",
+   "what_was_read": "ratrig.com / us.ratrig.com product pages via web search snippets - SECONDARY",
+   "secondary": true
+  },
+  "319": {
+   "url": "https://shop.carbide3d.com",
+   "what_was_read": "shop.carbide3d.com product/collection pages via web search snippets - SECONDARY",
+   "secondary": true
+  },
+  "320": {
+   "url": "https://sienci.com",
+   "what_was_read": "sienci.com posts (2021-12-30 MK2; MK2.5 pricing) via web search snippets - SECONDARY",
+   "secondary": true
+  },
+  "321": {
+   "url": "https://mkdocs-site-pipettin-bot-c53301f6e672325d7f7c6b853ac7d6eb1cdcd9.gitlab.io/Knowledgebase/Kinematic-Coupling",
+   "what_was_read": "https://mkdocs-site-pipettin-bot-c53301f6e672325d7f7c6b853ac7d6eb1cdcd9.gitlab.io/Knowledgebase/Kinematic-Coupling - search snippet, SECONDARY",
+   "secondary": true
+  },
+  "322": {
+   "url": "https://mechanosynthesis.mit.edu/experimental-determination-of-kinematic-coupling-repeatability-in-industrial-and-laboratory-conditions",
+   "what_was_read": "https://mechanosynthesis.mit.edu/experimental-determination-of-kinematic-coupling-repeatability-in-industrial-and-laboratory-conditions and MIT 2.70 kinematic coupling review - search snippets, SECONDARY",
+   "secondary": true
+  }
+ }
+}

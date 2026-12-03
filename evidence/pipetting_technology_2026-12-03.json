@@ -1,0 +1,1289 @@
+{
+ "meta": {
+  "date_seen": "2026-12-03",
+  "companion_report": "docs/pipetting.md (public summary); S# are listed in 'sources' below",
+  "source_ids": "S# refer to the 'sources' map in this file",
+  "confidence_key": {
+   "fetched": "read on the page itself",
+   "search_summary": "from a search tool's summary; lower confidence",
+   "secondary": "not a maker/standard/patent/peer-reviewed source"
+  },
+  "notes": "No assay named. OWN ARITHMETIC and OWN SYNTHESIS are labelled. Web tools hit a usage limit near the end; see not_found."
+ },
+ "timeline": [
+  {
+   "year": "1957",
+   "event": "Schnitger hand piston pipette with removable plastic tip; Eppendorf licenses it (patent grant date disputed: 1957 application vs 1961 issue)",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "confidence": "search_summary; S2 secondary"
+  },
+  {
+   "year": "1971",
+   "event": "Hamilton Digital Diluter",
+   "sources": [
+    "S4"
+   ],
+   "confidence": "search_summary"
+  },
+  {
+   "year": "1972",
+   "event": "Adjustable air-displacement pipette (Gilson/Lardy), sold as Pipetman",
+   "sources": [
+    "S3",
+    "S2"
+   ],
+   "confidence": "search_summary"
+  },
+  {
+   "year": "1980",
+   "event": "Hamilton Microlab 2000",
+   "sources": [
+    "S4"
+   ],
+   "confidence": "search_summary"
+  },
+  {
+   "year": "1986",
+   "event": "Beckman workstation with interchangeable tools",
+   "sources": [
+    "S5",
+    "S6"
+   ],
+   "confidence": "search_summary"
+  },
+  {
+   "year": "1990",
+   "event": "TomTec 96-channel liquid handling device",
+   "sources": [
+    "S7"
+   ],
+   "confidence": "secondary"
+  },
+  {
+   "year": "1995",
+   "event": "Tecan Genesis series",
+   "sources": [
+    "S8"
+   ],
+   "confidence": "secondary"
+  },
+  {
+   "year": "2000",
+   "event": "Hamilton Microlab STAR first series",
+   "sources": [
+    "S4"
+   ],
+   "confidence": "search_summary"
+  },
+  {
+   "year": "2000s",
+   "event": "Commercial acoustic droplet ejection (Labcyte Echo; now Beckman Coulter)",
+   "sources": [
+    "S29",
+    "S30"
+   ],
+   "confidence": "search_summary/fetched"
+  },
+  {
+   "year": "c.2012",
+   "event": "Andrew robot operates standard single-channel adjustable hand pipettes (vision-assisted)",
+   "sources": [
+    "S19"
+   ],
+   "confidence": "search_summary"
+  },
+  {
+   "year": "2014-2015",
+   "event": "Opentrons Kickstarter (2014); OT-One sold 2015 ~USD 2,000, stepper pressing a handheld pipette's plunger via adapters",
+   "sources": [
+    "S11",
+    "S12"
+   ],
+   "confidence": "secondary"
+  },
+  {
+   "year": "2017-2025",
+   "event": "Academic open machines pressing hand pipettes: OTTO 2020, FINDUS 2020, PALH 2025; pump/syringe alternatives: Sidekick 2022, Digital pipette 2023, BioCloneBot 2024",
+   "sources": [
+    "S14",
+    "S23",
+    "S24",
+    "S26",
+    "S27",
+    "S28"
+   ],
+   "confidence": "mixed"
+  },
+  {
+   "year": "2018",
+   "event": "Opentrons OT-2 with Opentrons' own electronic pipettes (closed hardware, open software); reason for the change not stated by maker",
+   "sources": [
+    "S11",
+    "S15"
+   ],
+   "confidence": "secondary/fetched"
+  },
+  {
+   "year": "2020",
+   "event": "Waters announces acquisition of Andrew Alliance (13 Jan); Andrew+ drives maker's own Bluetooth electronic pipettes",
+   "sources": [
+    "S20",
+    "S21"
+   ],
+   "confidence": "search_summary"
+  },
+  {
+   "year": "2020",
+   "event": "Biofoundry guidance: start with islands of automation, integrate later; integrated platforms costly and slow to set up",
+   "sources": [
+    "S39"
+   ],
+   "confidence": "fetched"
+  },
+  {
+   "year": "2023",
+   "event": "Opentrons Flex: pressure-sensing pipettes, 96-channel pulls tips on with an adapter",
+   "sources": [
+    "S11",
+    "S16"
+   ],
+   "confidence": "fetched"
+  },
+  {
+   "year": "undated (Integra)",
+   "event": "Integra ASSIST/ASSIST PLUS robots drive maker's own VIAFLO/VOYAGER electronic pipettes",
+   "sources": [
+    "S22"
+   ],
+   "confidence": "search_summary"
+  },
+  {
+   "year": "2010s-2020s",
+   "event": "Reconfigurable carts of dedicated devices with per-cart plate arms (Zymergen/Ginkgo); cloud labs with ~190-200 instrument types",
+   "sources": [
+    "S40",
+    "S41",
+    "S42"
+   ],
+   "confidence": "secondary/search_summary"
+  }
+ ],
+ "technologies": [
+  {
+   "technology": "Air-displacement piston, disposable tips",
+   "principle": "piston moves an air cushion; liquid only in tip (ISO Type A)",
+   "volume_range": "~0.5-1000 uL across tools; each tool ~10:1-50:1",
+   "accuracy_precision": [
+    "OT-2 P20 GEN2 1 uL: +/-15% / 5% CV; 20 uL: +/-1.5% / 0.8%",
+    "OT-2 P1000 1000 uL: +/-0.7% / 0.15%",
+    "Flex 1-ch 1 uL: +/-8% / 3.5%; 1000 uL: +/-0.5% / 0.15%",
+    "Hamilton ZEUS X1: <5% / <4% at 1 uL; <1% / <0.75% at 1000 uL"
+   ],
+   "contamination": "no carry-over between samples with fresh tips",
+   "liquid_sensitivity": "viscous, volatile and temperature errors; reverse pipetting reduces not removes",
+   "consumable_cost": "one tip per transfer; tip prices not researched",
+   "build_difficulty": "precision piston/cone; buy pipette or OEM channel",
+   "sources": [
+    "S15",
+    "S16",
+    "S45",
+    "S43",
+    "S44",
+    "S46",
+    "S47"
+   ]
+  },
+  {
+   "technology": "Positive displacement",
+   "principle": "piston contacts liquid inside capillary tip (ISO Type D1 reusable, D2 disposable)",
+   "volume_range": "down to ~25 nL in disposable PD tips (listing)",
+   "accuracy_precision": [
+    "ISO 8655-2:2022 Table 3 covers D2; values not obtained",
+    "review: more accurate than air displacement for dense/volatile liquids"
+   ],
+   "contamination": "D2 disposable avoids carry-over; D1 needs cleaning",
+   "liquid_sensitivity": "insensitive to temperature/vapour pressure; better with viscosity",
+   "consumable_cost": "special tips; not found",
+   "build_difficulty": "needs piston gripper in each tip; no open design found",
+   "sources": [
+    "S43",
+    "S10",
+    "S47",
+    "S49"
+   ]
+  },
+  {
+   "technology": "Liquid-filled system, fixed washable tips",
+   "principle": "syringe pump moves system liquid to steel tip, air gap separates sample",
+   "volume_range": "not found as a system figure",
+   "accuracy_precision": [
+    "set by syringe pump; system figure not found"
+   ],
+   "contamination": "wash needed; one study: two wash cycles undetectable carry-over; another (unverified): water wash insufficient for a sensitive application",
+   "liquid_sensitivity": "not found",
+   "consumable_cost": "minimal (system liquid)",
+   "build_difficulty": "pumps buyable; priming and washing are the hard parts",
+   "sources": [
+    "S44",
+    "S46",
+    "S50"
+   ]
+  },
+  {
+   "technology": "Syringe pump",
+   "principle": "stepper lead screw drives syringe plunger",
+   "volume_range": "set by syringe size",
+   "accuracy_precision": [
+    "Cavro XLP 6000: 6,000/48,000 steps, ~0.05% CV full stroke; accuracy 0.5% or 0.05% (sources conflict)",
+    "BioCloneBot: comparable to OT-2 P20/P300 in some cases, 1-200 uL (authors)",
+    "Digital pipette: within 0.5% error (authors)"
+   ],
+   "contamination": "depends on tip/air-gap arrangement",
+   "liquid_sensitivity": "liquid-filled mode avoids air-cushion effects (principle)",
+   "consumable_cost": "low",
+   "build_difficulty": "easiest precise option; tip interface improvised",
+   "sources": [
+    "S51",
+    "S52",
+    "S27",
+    "S28"
+   ]
+  },
+  {
+   "technology": "Time-pressure / solenoid valve",
+   "principle": "pressurised liquid released through fast valve; volume set by on-time and pressure",
+   "volume_range": "Lee VHS ~10 nL upward; I.DOT max 30 uL",
+   "accuracy_precision": [
+    "I.DOT CV <5% above 100 nL, <8% below (brochure)"
+   ],
+   "contamination": "non-contact; shared fluid path per channel",
+   "liquid_sensitivity": "needs calibration per liquid",
+   "consumable_cost": "I.DOT source plates; prices not found",
+   "build_difficulty": "valves/drivers buyable; calibration burden",
+   "sources": [
+    "S37",
+    "S35",
+    "S36"
+   ]
+  },
+  {
+   "technology": "Peristaltic",
+   "principle": "rollers squeeze tubing",
+   "volume_range": "Multidrop Combi 0.5-2,500 uL, 8 channels",
+   "accuracy_precision": [
+    "CV <=10% at 0.5 uL, <=5% at 2 uL, <=3% at 10 uL (small tube)",
+    "CV <=1.5% at 20 uL, <=1% at 100 uL (standard tube)"
+   ],
+   "contamination": "one reagent per cassette; dispense only",
+   "liquid_sensitivity": "not found",
+   "consumable_cost": "cassettes; price not found",
+   "build_difficulty": "open pumps exist; accuracy not found",
+   "sources": [
+    "S38",
+    "S26"
+   ]
+  },
+  {
+   "technology": "Acoustic droplet ejection",
+   "principle": "focused ultrasound ejects drops up into an inverted plate",
+   "volume_range": "Echo 525: 25 nL drops, 25 nL-5 uL per well-to-well transfer",
+   "accuracy_precision": [
+    "Echo 525: within 10% accuracy, <8% CV"
+   ],
+   "contamination": "contactless, no tips",
+   "liquid_sensitivity": "fluid classes; up to 50% glycerol; viscous liquids main weakness",
+   "consumable_cost": "qualified source plates; 384PP working 15-65 uL, LDV 2.5-12 uL",
+   "build_difficulty": "not realistic; no open design",
+   "sources": [
+    "S30",
+    "S53",
+    "S54",
+    "S10",
+    "S55"
+   ]
+  },
+  {
+   "technology": "Micro-diaphragm",
+   "principle": "disposable chip with diaphragm pump and valves",
+   "volume_range": "0.1 uL steps upward (LV); continuous flow from ~5 uL",
+   "accuracy_precision": [
+    "LV chip CV <3%, accuracy 10%; Hi-Fi CV <2%; marketing 1.4% at 0.1 uL"
+   ],
+   "contamination": "chip per reagent; dispense only",
+   "liquid_sensitivity": "handles 70% glycerol, beads, master mix (maker)",
+   "consumable_cost": "chips, 0.75-1 M cycles life; prices not found",
+   "build_difficulty": "proprietary chips; no open design",
+   "sources": [
+    "S31",
+    "S32"
+   ]
+  }
+ ],
+ "iso_8655": {
+  "multichannel_tip_position_tolerance_mm": {
+   "<100 uL": 0.5,
+   "100-350 uL": 1.0,
+   ">350 uL": 1.5
+  },
+  "reference_methods": {
+   "part6": "gravimetric",
+   "part8": "photometric (new 2022)",
+   "part7": "alternative methods"
+  },
+  "table_2002_single_channel_nominal": [
+   {
+    "uL": 1,
+    "sys_pct": 5.0,
+    "cv_pct": 5.0
+   },
+   {
+    "uL": 2,
+    "sys_pct": 4.0,
+    "cv_pct": 2.0
+   },
+   {
+    "uL": 5,
+    "sys_pct": 2.5,
+    "cv_pct": 1.5
+   },
+   {
+    "uL": 10,
+    "sys_pct": 1.2,
+    "cv_pct": 0.8
+   },
+   {
+    "uL": 20,
+    "sys_pct": 1.0,
+    "cv_pct": 0.5
+   },
+   {
+    "uL": 50,
+    "sys_pct": 1.0,
+    "cv_pct": 0.4
+   },
+   {
+    "uL": 100,
+    "sys_pct": 0.8,
+    "cv_pct": 0.3
+   },
+   {
+    "uL": 200,
+    "sys_pct": 0.8,
+    "cv_pct": 0.3
+   },
+   {
+    "uL": 500,
+    "sys_pct": 0.8,
+    "cv_pct": 0.3
+   },
+   {
+    "uL": 1000,
+    "sys_pct": 0.8,
+    "cv_pct": 0.3
+   }
+  ],
+  "table_2022": "not found (paywalled); small-volume limits reported tightened",
+  "sources": [
+   "S43",
+   "S57",
+   "S58",
+   "S59 (secondary, 2002 values)"
+  ]
+ },
+ "builder_options": [
+  {
+   "option": "Press plunger of bought manual pipette",
+   "examples": "OT-One, original Andrew, OTTO, FINDUS, PALH, cobot studies",
+   "measured_accuracy": "OTTO 2.5% avg error one test vs 1.5% spec; FINDUS <0.3% (authors); no full ISO test found",
+   "gains": "lowest cost (~USD 400-1,500 builds); calibrated serviceable instrument",
+   "gives_up": "manual volume setting; blow-out 12-32 N and eject 4-41 N forces; no LLD/clot detection; tip loading sensitive to 0.5 mm error; tip checks doubled run time (OTTO); drift/wear data not found",
+   "why_moved_away": "maker reasons not found; open authors cite maintenance/cost and poor fit to robots",
+   "sources": [
+    "S11",
+    "S12",
+    "S14",
+    "S19",
+    "S23",
+    "S24",
+    "S26",
+    "S61",
+    "S63",
+    "S64"
+   ]
+  },
+  {
+   "option": "Drive a bought electronic pipette",
+   "examples": "Integra ASSIST PLUS, Andrew+ (own pipettes only)",
+   "measured_accuracy": "open project with measured accuracy: not found",
+   "gains": "motor volume and blow-out; maker calibration",
+   "gives_up": "proprietary control; no LLD reported; eject 0.2-2.7 kgf still needed",
+   "sources": [
+    "S20",
+    "S22",
+    "S28",
+    "S63"
+   ]
+  },
+  {
+   "option": "Purpose-built stepper piston pipettor",
+   "examples": "Opentrons OT-2 GEN2/Flex pipettes; Science Jubilee mounts OT-2 pipette; pipettin-bot own pipette (no data)",
+   "measured_accuracy": "see technologies table (maker specs)",
+   "gains": "programmable volume; Flex adds pressure LLD on some channels",
+   "gives_up": "cost USD 2,750-3,950 per OT-2 pipette (list); open designs unproven",
+   "sources": [
+    "S15",
+    "S16",
+    "S18",
+    "S65",
+    "S66",
+    "S48"
+   ]
+  },
+  {
+   "option": "Syringe + stepper",
+   "examples": "BioCloneBot, Digital pipette, MULA",
+   "measured_accuracy": "comparable to OT-2 in some cases (BioCloneBot); within 0.5% (Digital pipette); authors' claims",
+   "gains": "cheap, stiff drive, high resolution, air-gap or liquid-filled",
+   "gives_up": "improvised tip interface; no sensing unless added",
+   "sources": [
+    "S27",
+    "S28",
+    "S67"
+   ]
+  },
+  {
+   "option": "OEM pipetting module with pressure sensing",
+   "examples": "Tecan Cavro ADP / ADP Detect; Hamilton ZEUS X1/X5/LT",
+   "measured_accuracy": "ZEUS X1 <5% at 1 uL, <1% at 1000 uL (maker)",
+   "gains": "pLLD/cLLD, clot/empty/foam detection via pressure traces, tip presence, CAN control, factory calibration",
+   "gives_up": "price and hobbyist availability not found (OEM channels); proprietary tips",
+   "sources": [
+    "S45",
+    "S68",
+    "S69",
+    "S70"
+   ]
+  },
+  {
+   "option": "Multichannel head (8 or 96)",
+   "examples": "OT-2/Flex 8-channel; Flex 96 with tip-rack adapter",
+   "measured_accuracy": "OT-2 P20 8-ch at 1 uL +/-20%/10% vs single +/-15%/5%",
+   "gains": "8x or 96x throughput",
+   "gives_up": "force scales with tip count; ISO 0.5-1.5 mm tip position tolerance; Flex senses liquid on end channels only",
+   "sources": [
+    "S15",
+    "S16",
+    "S43",
+    "S71",
+    "S72"
+   ]
+  }
+ ],
+ "tip_forces": [
+  {
+   "item": "Manual pipette tip ejection",
+   "value": "0.44-4.21 kgf (~4-41 N) five manual 200 uL-class models",
+   "per": "1 tip",
+   "sources": [
+    "S63"
+   ],
+   "confidence": "fetched"
+  },
+  {
+   "item": "Electronic pipette tip ejection",
+   "value": "0.20-2.68 kgf",
+   "per": "1 tip",
+   "sources": [
+    "S63"
+   ],
+   "confidence": "fetched"
+  },
+  {
+   "item": "Manual plunger / blow-out",
+   "value": "0.43-0.71 kgf / 1.20-3.30 kgf",
+   "per": "stroke",
+   "sources": [
+    "S63"
+   ],
+   "confidence": "fetched"
+  },
+  {
+   "item": "Tip ejection range (maker paper)",
+   "value": "1 to over 8 kg, average 4 kg",
+   "per": "1 tip",
+   "sources": [
+    "S64"
+   ],
+   "confidence": "fetched"
+  },
+  {
+   "item": "Hand tip seating",
+   "value": "53.4-66.75 N",
+   "per": "1 tip",
+   "sources": [
+    "S73"
+   ],
+   "confidence": "search_summary (patent)"
+  },
+  {
+   "item": "Friction-fit attach test",
+   "value": "3.8/4.8/6.3 kg (~37/47/62 N); <4 kg risk of leak or drop",
+   "per": "1 tip",
+   "sources": [
+    "S74"
+   ],
+   "confidence": "search_summary (vendor)"
+  },
+  {
+   "item": "Lip-seal cone",
+   "value": "~5 N per cone; ~40 N for eight-tip multichannel",
+   "per": "1 and 8 tips",
+   "sources": [
+    "S75"
+   ],
+   "confidence": "search_summary (patent)"
+  },
+  {
+   "item": "Robot-held manual pipette",
+   "value": "attachment likely fails below 10 N",
+   "per": "1 tip",
+   "sources": [
+    "S61"
+   ],
+   "confidence": "search_summary"
+  },
+  {
+   "item": "96-tip manifold",
+   "value": "75-250 lb (OWN ARITHMETIC ~330-1,110 N; ~3.5-11.6 N per tip)",
+   "per": "96 tips",
+   "sources": [
+    "S72"
+   ],
+   "confidence": "fetched (patent)"
+  },
+  {
+   "item": "384 tips",
+   "value": ">=500 lb (OWN ARITHMETIC ~2,200 N; ~5.8 N per tip)",
+   "per": "384 tips",
+   "sources": [
+    "S76"
+   ],
+   "confidence": "fetched (patent)"
+  },
+  {
+   "item": "Eight tips (inference)",
+   "value": "OWN ARITHMETIC 40-93 N at patent per-tip range; 300-530 N at hand-seating force",
+   "per": "8 tips",
+   "sources": [
+    "S72",
+    "S73",
+    "S75"
+   ],
+   "confidence": "inference"
+  },
+  {
+   "item": "How force is avoided",
+   "value": "Hamilton CO-RE O-ring compression seal; Flex 96 pulls rack up with adapter; compliant spring/flexure heads with endstop (OTTO, Science Jubilee); separate strip posts; partial pick-up",
+   "per": "",
+   "sources": [
+    "S69",
+    "S16",
+    "S14",
+    "S65",
+    "S71"
+   ],
+   "confidence": "mixed"
+  },
+  {
+   "item": "Platform stiffness/repeatability",
+   "value": "OT-2/Flex: not found; FDM gantry positioning error 0.17-0.32 mm (no stiffness); LongMill hobby CNC <0.1 mm at 10 N (~125-205 N/mm OWN ARITHMETIC); PF400 arm +/-0.090 mm, 0.5 kg; OTTO 320 um reversal error, 500 um tip-miss",
+   "per": "",
+   "sources": [
+    "S77",
+    "S78",
+    "S79",
+    "S82",
+    "S14"
+   ],
+   "confidence": "search_summary/fetched"
+  },
+  {
+   "item": "Implication (OWN SYNTHESIS)",
+   "value": "100-300 N on a ~100-200 N/mm frame deflects ~0.5-3 mm, exceeding the 0.5 mm tip tolerance; real projects stay single-channel, add compliance with a stop, or change the coupling/load path",
+   "per": "",
+   "sources": [
+    "S43",
+    "S14",
+    "S79"
+   ],
+   "confidence": "inference"
+  }
+ ],
+ "dedicated_instruments": [
+  {
+   "instrument": "Micro-diaphragm dispenser (Mantis)",
+   "covers": "reagent addition 0.1 uL up across 6-1536-well plates; many plates fast; beads/glycerol",
+   "does_not_cover": "aspiration from sample plate (not described); per-sample transfers; mixing; tube-to-plate",
+   "dead_volume": "6 uL (LV, tip reservoir), 15 uL (HV), ~150 uL continuous flow",
+   "reagents": "one per chip; changer 24/48 chips; a facility config 6",
+   "price": "not found",
+   "sources": [
+    "S31",
+    "S32",
+    "S83"
+   ]
+  },
+  {
+   "instrument": "Acoustic dispenser (Echo 525)",
+   "covers": "many-to-many low-volume transfer, miniaturisation, contactless reformatting",
+   "does_not_cover": "aspiration (bead supernatant removal kept on a tip head); bulk volumes (2.5 uL per reservoir micro-well transfer, 5 uL per well-to-well); viscous liquids",
+   "dead_volume": "source working volumes 15-65 uL (384PP), 2.5-12 uL (LDV)",
+   "reagents": "any well of source plate",
+   "price": "JPY 53,994,000 excl. tax Japan list (unverified)",
+   "sources": [
+    "S53",
+    "S54",
+    "S84",
+    "S10",
+    "S56"
+   ]
+  },
+  {
+   "instrument": "Peristaltic bulk dispenser (Multidrop Combi)",
+   "covers": "whole-plate bulk addition 0.5-2,500 uL",
+   "does_not_cover": "aspiration; per-well different liquids",
+   "dead_volume": "not found",
+   "reagents": "one per cassette",
+   "price": "not found",
+   "sources": [
+    "S38"
+   ]
+  },
+  {
+   "instrument": "PD non-contact dispenser (dragonfly discovery)",
+   "covers": "200 nL-4 mL dispenses, 3/6/10 heads",
+   "does_not_cover": "aspiration from sample plates (dispense design)",
+   "dead_volume": "not found",
+   "reagents": "one per head",
+   "price": "not found",
+   "sources": [
+    "S34"
+   ]
+  },
+  {
+   "instrument": "Pressure-through-well dispenser (I.DOT)",
+   "covers": "nL dispensing from 96-well source plate",
+   "does_not_cover": "aspiration; >30 uL per dispense",
+   "dead_volume": "<1 uL water",
+   "reagents": "up to 96 source wells",
+   "price": "not found",
+   "sources": [
+    "S35"
+   ]
+  },
+  {
+   "instrument": "Plate sealers, peelers, washers, readers",
+   "covers": "sealing, washing, reading",
+   "does_not_cover": "liquid transfer",
+   "dead_volume": "n/a",
+   "reagents": "n/a",
+   "price": "not researched (not found)",
+   "sources": []
+  },
+  {
+   "instrument": "Plate movers / carts",
+   "covers": "linking devices (PF400 0.5 kg, +/-0.090 mm; Ginkgo carts reconfigure in minutes)",
+   "does_not_cover": "liquid handling; needs per-instrument integration kit and driver",
+   "dead_volume": "n/a",
+   "reagents": "n/a",
+   "price": "not found",
+   "sources": [
+    "S82",
+    "S40",
+    "S41"
+   ]
+  },
+  {
+   "instrument": "Tip-based gantry (comparison row)",
+   "covers": "aspiration, mixing, fresh tip per sample, serial dilution, cherry-picking, tube-to-plate, bead clean-up",
+   "does_not_cover": "sub-uL transfers as precisely as acoustic; fastest bulk fills",
+   "dead_volume": "low per reagent for small batches (not quantified)",
+   "reagents": "any",
+   "price": "Flex configs from USD 26,400; established USD 50k-250k (2020)",
+   "sources": [
+    "S17",
+    "S10",
+    "S84"
+   ]
+  }
+ ],
+ "arguments": [
+  {
+   "position": "start with standalone instruments, integrate later; integration costly and slow; staff 5-10; maintenance up to 15%/yr",
+   "who": "Holowko et al. 2020 (academic biofoundry authors)",
+   "sources": [
+    "S39"
+   ]
+  },
+  {
+   "position": "modular carts of dedicated devices beat rigid workcells; integration kit per instrument still needed",
+   "who": "Zymergen/Ginkgo (company)",
+   "sources": [
+    "S40",
+    "S41"
+   ]
+  },
+  {
+   "position": "acoustic miniaturisation cut reagent cost >80% and time ~166 h to ~10 h for 384 samples, but aspiration steps stayed on a tip head",
+   "who": "Mayday et al. 2019 (academic)",
+   "sources": [
+    "S84"
+   ]
+  },
+  {
+   "position": "dispense-only robots cannot do transfers between sample wells",
+   "who": "Sidekick authors 2022",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "position": "vendor-neutral quantitative comparison of workcells vs standalone instruments",
+   "who": "not found",
+   "sources": []
+  }
+ ],
+ "synthesis_own": {
+  "label": "OWN SYNTHESIS, not sourced findings",
+  "high_throughput_fixed_process": "dedicated dispensers + acoustic + mover give largest reagent/tip savings and speed, still keep a tip head for aspiration",
+  "service_biofoundry_or_cloud_lab": "modular dedicated devices on movers suit varied standard menus, at the cost of integration work and staff",
+  "small_lab_small_irregular_batches": "one tip-based gantry fits better: covers aspirate, mix, fresh tip per sample, tubes; small dead volumes relative to small batches; one capital item; add a bulk dispenser only when a reagent is routinely added to many wells",
+  "middle_ground": "tip gantry for aspiration steps plus one bulk dispenser"
+ },
+ "not_found": [
+  "ISO 8655-2:2022 table values",
+  "maker reasons for Opentrons and Andrew moving from hand to own pipettes",
+  "wear/drift of robot-pressed hand pipettes",
+  "automatic volume-dial setting projects",
+  "OT-2/Flex stiffness, payload, positioning repeatability",
+  "measured stiffness of FDM printers and tool-changers",
+  "prices for Cavro ADP, ZEUS, Mantis, Multidrop, dragonfly, I.DOT, arms, sealers, readers, washers",
+  "Tecan first liquid handler; Mantis launch year",
+  "full texts not read due to usage limit: Sandu et al. forces, BioCloneBot table, ClipTip note, FR 3 026 658 and EP1884286 patents, Tempest/Certus specs, MultiFlo"
+ ],
+ "sources": {
+  "S1": {
+   "url": "https://eppendorf.com/SK-sk/discover/60-years-pipette-anniversary/pipettes-no-longer-suck",
+   "what_was_read": "https://eppendorf.com/SK-sk/discover/60-years-pipette-anniversary/pipettes-no-longer-suck - Eppendorf history (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S2": {
+   "url": "https://en.wikipedia.org/wiki/Heinrich_Schnitger",
+   "what_was_read": "https://en.wikipedia.org/wiki/Heinrich_Schnitger and https://EN.wikipedia.com/wiki/Pipette - SECONDARY (search summary).",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S3": {
+   "url": "https://si.edu/object/pipetman-micropipettor:nmah_1427344",
+   "what_was_read": "https://si.edu/object/pipetman-micropipettor:nmah_1427344 - Smithsonian catalogue (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S4": {
+   "url": "https://jobs.hamilton.ch/en/about-us/history-and-milestones/",
+   "what_was_read": "https://jobs.hamilton.ch/en/about-us/history-and-milestones/ ; https://www.hamiltoncompany.com/history - Hamilton milestones (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S5": {
+   "url": "https://beckman.com/liquid-handlers",
+   "what_was_read": "https://beckman.com/liquid-handlers - Beckman history line (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S6": {
+   "url": "https://digital.sciencehistory.org/works/nv935311q",
+   "what_was_read": "https://digital.sciencehistory.org/works/nv935311q - Beckman 1986 workstation catalogue entry (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S7": {
+   "url": "https://htds.wordpress.ncsu.edu/topics/liquid-handlers/",
+   "what_was_read": "https://htds.wordpress.ncsu.edu/topics/liquid-handlers/ - SECONDARY course page (search summary).",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S8": {
+   "url": "https://en.wikipedia.com/wiki/Tecan",
+   "what_was_read": "https://en.wikipedia.com/wiki/Tecan - SECONDARY (search summary).",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S9": {
+   "url": "https://Www.Wikipedia.org/wiki/Laboratory_robotics",
+   "what_was_read": "https://Www.Wikipedia.org/wiki/Laboratory_robotics - SECONDARY (search summary).",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S10": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7576741",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7576741 - Tegally et al., BMC Genomics 2020;21:729, doi:10.1186/s12864-020-07137-1, review of robotic liquid handling (fetched).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S11": {
+   "url": "https://en.wikipedia.org/wiki/Opentrons",
+   "what_was_read": "https://en.wikipedia.org/wiki/Opentrons - SECONDARY (fetched).",
+   "secondary": true,
+   "search_summary": false
+  },
+  "S12": {
+   "url": "https://mswiseman.github.io/gentlabottobot",
+   "what_was_read": "https://mswiseman.github.io/gentlabottobot - SECONDARY community blog (search summary).",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S13": {
+   "url": "https://gitlab.com/open-la/pipettin-bot/-/issues/222",
+   "what_was_read": "https://gitlab.com/open-la/pipettin-bot/-/issues/222 (links OT-One models fork) - SECONDARY.",
+   "secondary": true,
+   "search_summary": false
+  },
+  "S14": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7424513/",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7424513/ - Florian et al., Sci Rep 2020;10:13663, doi:10.1038/s41598-020-70465-5, OTTO (fetched).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S15": {
+   "url": "https://docs.opentrons.com/ot-2/pipettes/",
+   "what_was_read": "https://docs.opentrons.com/ot-2/pipettes/ - OT-2 GEN2 specs, tip attach text (fetched).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S16": {
+   "url": "https://docs.opentrons.com/flex/system-description/pipettes/",
+   "what_was_read": "https://docs.opentrons.com/flex/system-description/pipettes/ - Flex specs, sensors, tip pickup (fetched).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S17": {
+   "url": "https://opentrons.com/robots/flex",
+   "what_was_read": "https://opentrons.com/robots/flex - price \"Configurations starting at $26,400\" (fetched; undated).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S18": {
+   "url": "https://opentrons.com/products/pipettes/",
+   "what_was_read": "https://opentrons.com/products/pipettes/ and https://opentrons.com/pipettes - OT-2 pipette prices (search summary; two page versions disagree).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S19": {
+   "url": "https://pdf.medicalexpo.com/pdf/andrew-alliance-sa/better-pipetting-better-data-better-science/107076-152002.html",
+   "what_was_read": "https://pdf.medicalexpo.com/pdf/andrew-alliance-sa/better-pipetting-better-data-better-science/107076-152002.html - Andrew Alliance catalogue (c) 2012 (search summary; hosted by a SECONDARY aggregator).",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S20": {
+   "url": "https://www.waters.com/nextgen/us/en/products/laboratory-automation-and-equipment/andrew-plus-pipetting-robot.html",
+   "what_was_read": "https://www.waters.com/nextgen/us/en/products/laboratory-automation-and-equipment/andrew-plus-pipetting-robot.html - Andrew+ page (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S21": {
+   "url": "https://ir.waters.com/News--Events/newsroom/news-details/2020/Waters-to-Acquire-Andrew-Alliance/default.aspx",
+   "what_was_read": "https://ir.waters.com/News--Events/newsroom/news-details/2020/Waters-to-Acquire-Andrew-Alliance/default.aspx - Waters press release (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S22": {
+   "url": "https://www.integra-biosciences.com/en/pipetting-robots/assist-plus",
+   "what_was_read": "https://www.integra-biosciences.com/en/pipetting-robots/assist-plus - ASSIST PLUS (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S23": {
+   "url": "https://doi.org/10.1177/2472630319877374",
+   "what_was_read": "Europe PMC record for PMID 31540570 - Barthels et al., SLAS Technol 2020;25(2):190-199, doi:10.1177/2472630319877374, FINDUS abstract (fetched via https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31540570...).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S24": {
+   "url": "https://doi.org/10.1016/j.slast.2024.100239",
+   "what_was_read": "Europe PMC record - Naranbat et al., SLAS Technol 2025;30(3):100239, doi:10.1016/j.slast.2024.100239, PALH abstract (fetched).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S25": {
+   "url": "https://doi.org/10.1371/journal.pone.0179636",
+   "what_was_read": "Europe PMC record PMID 28622373 - Steffens et al., PLoS ONE 2017;12:e0179636 (fetched abstract).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S26": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9168727",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9168727 - Keesey, LeSuer, Schrier, HardwareX 2022;12:e00319, Sidekick (fetched, first 100k chars).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S27": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10955647",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10955647 - BioCloneBot, HardwareX 2024;18:e00516, doi:10.1016/j.ohx.2024.e00516 (search summary only; fetch blocked by usage limit).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S28": {
+   "url": "https://pubs.rsc.org/en/content/articlelanding/2023/dd/d3dd00115f",
+   "what_was_read": "https://pubs.rsc.org/en/content/articlelanding/2023/dd/d3dd00115f - Digital pipette, Digital Discovery 2023 (search summary; fetch returned 403). S28b doi:10.1039/d5dd00336a v2 (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S29": {
+   "url": "https://journals.sagepub.com/doi/10.1177/2211068215615096",
+   "what_was_read": "https://journals.sagepub.com/doi/10.1177/2211068215615096 - 2015 ADE review (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S30": {
+   "url": "https://www.beckman.com/liquid-handlers/echo-acoustic-technology",
+   "what_was_read": "https://www.beckman.com/liquid-handlers/echo-acoustic-technology - Echo technology page (fetched).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S31": {
+   "url": "https://help.formulatrix.com/mantis/5.1/Content/Chip_Specifications_Reference.htm",
+   "what_was_read": "https://help.formulatrix.com/mantis/5.1/Content/Chip_Specifications_Reference.htm - chip table (fetched).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S32": {
+   "url": "https://www.formulatrix.com/mantis",
+   "what_was_read": "https://www.formulatrix.com/mantis - Mantis page (fetched).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S33": {
+   "url": "https://formulatrix.com/liquid-handling-systems/tempest-liquid-handler/",
+   "what_was_read": "https://formulatrix.com/liquid-handling-systems/tempest-liquid-handler/ - Tempest (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S34": {
+   "url": "https://sptlabtech.com/products/dragonfly/dragonfly-discovery",
+   "what_was_read": "https://sptlabtech.com/products/dragonfly/dragonfly-discovery and SPT technical sheets (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S35": {
+   "url": "https://www.cytena.com/wp-content/uploads/2025/05/I.DOT-S-Technical-Datasheet.pdf",
+   "what_was_read": "https://www.cytena.com/wp-content/uploads/2025/05/I.DOT-S-Technical-Datasheet.pdf and I.DOT-L datasheet, v3.1 Dec 2024; https://dispendix.com/hubfs/I-DOT-Brochure-210x210mm-RGB-2024.pdf (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S36": {
+   "url": "https://trajanscimed.com/products/certus-flex-liquid-dispenser",
+   "what_was_read": "https://trajanscimed.com/products/certus-flex-liquid-dispenser (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S37": {
+   "url": "https://www.theleeco.com/uploads/2021/12/vhs-series-spotlight.pdf",
+   "what_was_read": "https://www.theleeco.com/uploads/2021/12/vhs-series-spotlight.pdf and VHS product pages (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S38": {
+   "url": "https://assets.thermofisher.com/TFS-Assets/LPD/Specification-Sheets/multidrop-combi-specsheet.pdf",
+   "what_was_read": "https://assets.thermofisher.com/TFS-Assets/LPD/Specification-Sheets/multidrop-combi-specsheet.pdf ; https://assets.thermofisher.com/TFS-Assets/LCD/Specification-Sheets/Multidrop-Combi-SMART-Info-Sheet-EN.pdf (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S39": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7998708",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7998708 - Holowko et al., Synth Biol 2020;6(1):ysaa026, \"Building a biofoundry\" (fetched).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S40": {
+   "url": "https://medium.com/@ZymergenTechBlog/the-case-for-modular-lab-automation-c34f214e1276",
+   "what_was_read": "https://medium.com/@ZymergenTechBlog/the-case-for-modular-lab-automation-c34f214e1276 - SECONDARY company blog (search summary).",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S41": {
+   "url": "https://ginkgo.bio/resources/blog/automation-designed-to-adapt",
+   "what_was_read": "https://ginkgo.bio/resources/blog/automation-designed-to-adapt ; https://automation.ginkgo.bio/product/hardware - company pages (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S42": {
+   "url": "https://aws.amazon.com/blogs/startups/how-emerald-cloud-lab-is-revolutionizing-the-laboratory-using-aws",
+   "what_was_read": "https://aws.amazon.com/blogs/startups/how-emerald-cloud-lab-is-revolutionizing-the-laboratory-using-aws and press PDFs at cmu.edu - SECONDARY (search summary).",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S43": {
+   "url": "https://cdn.standards.iteh.ai/samples/68797/22112a5d4edc44e8b371f0d3db6ef112/ISO-8655-2-2022.pdf",
+   "what_was_read": "https://cdn.standards.iteh.ai/samples/68797/22112a5d4edc44e8b371f0d3db6ef112/ISO-8655-2-2022.pdf - ISO 8655-2:2022 official preview pages (fetched, text extracted).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S44": {
+   "url": "https://tecan.com/blog/how-to-choose-the-right-liquid-handling-automation-system-for-your-lab-needs",
+   "what_was_read": "https://tecan.com/blog/how-to-choose-the-right-liquid-handling-automation-system-for-your-lab-needs - maker blog (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S45": {
+   "url": "https://www.hamiltoncompany.com/product-specs/6606801-01",
+   "what_was_read": "https://www.hamiltoncompany.com/product-specs/6606801-01 ; /6606801-05 ; /800888 - ZEUS specs (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S46": {
+   "url": "https://www.labmanager.com/minimizing-cross-contamination-in-automated-liquid-handling-workflows-35194",
+   "what_was_read": "https://www.labmanager.com/minimizing-cross-contamination-in-automated-liquid-handling-workflows-35194 - SECONDARY (search summary).",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S47": {
+   "url": "https://www.labmanager.com/environmental-lab-pipetting-techniques-for-viscous-and-volatile-sample-matrices-35510",
+   "what_was_read": "https://www.labmanager.com/environmental-lab-pipetting-techniques-for-viscous-and-volatile-sample-matrices-35510 and vendor pipetting guides - SECONDARY (search summary).",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S48": {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6187506/",
+   "what_was_read": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6187506/ - open 3D-printable adjustable micropipette meeting ISO (search summary; not fetched).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S49": {
+   "url": "https://www.fishersci.com/shop/products/spool26000pipet-9mm-non-st-96/NC0012189",
+   "what_was_read": "https://www.fishersci.com/shop/products/spool26000pipet-9mm-non-st-96/NC0012189 - SECONDARY listing.",
+   "secondary": true,
+   "search_summary": false
+  },
+  "S50": {
+   "url": "https://agilent.com/cs/library/technicaloverviews/public/5990-3651en_lo%20CMS.pdf",
+   "what_was_read": "https://agilent.com/cs/library/technicaloverviews/public/5990-3651en_lo%20CMS.pdf - Agilent wash study (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S51": {
+   "url": "https://www.labwrench.com/equipment/14621/tecan-cavro-xlp-6000-pump",
+   "what_was_read": "https://www.labwrench.com/equipment/14621/tecan-cavro-xlp-6000-pump - SECONDARY listing.",
+   "secondary": true,
+   "search_summary": false
+  },
+  "S52": {
+   "url": "https://pr.mono.ipros.com/en/tecan_oem/product/detail/2000353510",
+   "what_was_read": "https://pr.mono.ipros.com/en/tecan_oem/product/detail/2000353510 - Tecan Japan page on distributor site (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S53": {
+   "url": "https://www.beckman.com/liquid-handlers/echo-525",
+   "what_was_read": "https://www.beckman.com/liquid-handlers/echo-525 - Echo 525 specs (fetched).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S54": {
+   "url": "https://cpos.hku.hk/wp-content/uploads/2026/01/SOP_Beckman_Echo650_20260129.pdf",
+   "what_was_read": "https://cpos.hku.hk/wp-content/uploads/2026/01/SOP_Beckman_Echo650_20260129.pdf - facility SOP, SECONDARY (search summary); consumables brochure https://media.beckman.com/-/media/pdf-assets/brochures/automation-echo-liquid-handler-consumables-brochure-2023-05.pdf.",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S55": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7728459",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7728459 - 2020 ejection review (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S56": {
+   "url": "https://www.beckman.jp/liquid-handlers/echo-acoustic/echo-525/001-10080r",
+   "what_was_read": "https://www.beckman.jp/liquid-handlers/echo-acoustic/echo-525/001-10080r - Japan list price (search summary only; redirect target returned \"Product not found\"). UNVERIFIED.",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S57": {
+   "url": "https://www.sartorius.com/resource/blob/1423848/06b51eadd4460a4bd5b3f99a6e3e2ca5/pipette-tip-system-iso-8655-2022-pova-infographic-en-sartori-1--data.pdf",
+   "what_was_read": "https://www.sartorius.com/resource/blob/1423848/06b51eadd4460a4bd5b3f99a6e3e2ca5/pipette-tip-system-iso-8655-2022-pova-infographic-en-sartori-1--data.pdf - maker infographic (fetched, text extracted).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S58": {
+   "url": "https://www.selectscience.net/article/pipette-calibration-iso-8655-2022-everything-you-need-to-know",
+   "what_was_read": "https://www.selectscience.net/article/pipette-calibration-iso-8655-2022-everything-you-need-to-know and Mettler-Toledo pages - SECONDARY (search summary).",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S59": {
+   "url": "https://watersciences.unl.edu/sites/unl.edu.ianr.nebraska-water-center.water-sciences-laboratory/files/media/file/Micropipette.pdf",
+   "what_was_read": "https://watersciences.unl.edu/sites/unl.edu.ianr.nebraska-water-center.water-sciences-laboratory/files/media/file/Micropipette.pdf - university SOP (2018) reproducing ISO 8655-2 Table 1 - SECONDARY (fetched, text extracted).",
+   "secondary": true,
+   "search_summary": false
+  },
+  "S60": {
+   "url": null,
+   "what_was_read": "Public Lab note 18024 (8-channel manual pipette robot, Boggs & Summers) - SECONDARY; search summary only; page unreachable.",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S61": {
+   "url": "https://doi.org/10.3390/robotics14010002",
+   "what_was_read": "https://doi.org/10.3390/robotics14010002 - Sandu et al., Robotics (MDPI) 2025;14(1):2, forces for a robot-held manual pipette (search summary; full text failed to load). Title names an assay.",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S62": {
+   "url": "https://www.researchgate.net/publication/361755379",
+   "what_was_read": "https://www.researchgate.net/publication/361755379 - cobot with manual pipette - SECONDARY listing.",
+   "secondary": true,
+   "search_summary": false
+  },
+  "S63": {
+   "url": "https://stacks.cdc.gov/view/cdc/216425/cdc_216425_DS1.pdf",
+   "what_was_read": "https://stacks.cdc.gov/view/cdc/216425/cdc_216425_DS1.pdf - Lichty, Janowitz, Rempel, Work 2011;39:177-185, doi:10.3233/WOR-2011-1164 (fetched, Table 1 text extracted).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S64": {
+   "url": "https://www.mt.com/dam/RAININ/PDFs/ErgoPapers/tr2001_2.pdf",
+   "what_was_read": "https://www.mt.com/dam/RAININ/PDFs/ErgoPapers/tr2001_2.pdf - Rainin ergonomics paper, 2001 (fetched, text extracted) - maker paper.",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S65": {
+   "url": "https://science-jubilee.readthedocs.io/en/stable/building/pipette_tool.html",
+   "what_was_read": "https://science-jubilee.readthedocs.io/en/stable/building/pipette_tool.html - Science Jubilee pipette tool docs (fetched).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S66": {
+   "url": "https://mkdocs-site-pipettin-bot-c53301f6e672325d7f7c6b853ac7d6eb1cdcd9.gitlab.io/Technical-Overview",
+   "what_was_read": "https://mkdocs-site-pipettin-bot-c53301f6e672325d7f7c6b853ac7d6eb1cdcd9.gitlab.io/Technical-Overview ; https://gitlab.com/open-la/pipettin-bot/-/issues/80 - SECONDARY project docs (search summary).",
+   "secondary": true,
+   "search_summary": true
+  },
+  "S67": {
+   "url": "https://doaj.org/article/fa33bf41c8b144c3a28ecbcf26f5fd94",
+   "what_was_read": "https://doaj.org/article/fa33bf41c8b144c3a28ecbcf26f5fd94 - MULA, HardwareX Dec 2024 (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S68": {
+   "url": "https://partnering.tecan.com/cavro-air-displacement-pipettor-for-oem-liquid-handling",
+   "what_was_read": "https://partnering.tecan.com/cavro-air-displacement-pipettor-for-oem-liquid-handling ; Tecan blog on ADP Detect (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S69": {
+   "url": "https://www.hamiltoncompany.com/what-is-co-re-ii-technology",
+   "what_was_read": "https://www.hamiltoncompany.com/what-is-co-re-ii-technology ; https://www.selectscience.net/article/optimum-pipette-tip-alignment-with-hamilton-s-perfecttouch-tip-technology (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S70": {
+   "url": "https://www.hamiltoncompany.com/automated-liquid-handling/everything-you-need-to-know-about-liquid-handling/using-pressure-data-to-address-challenges-of-automated-pipetting",
+   "what_was_read": "https://www.hamiltoncompany.com/automated-liquid-handling/everything-you-need-to-know-about-liquid-handling/using-pressure-data-to-address-challenges-of-automated-pipetting (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S71": {
+   "url": "https://opentrons.com/resource/page/14/",
+   "what_was_read": "https://opentrons.com/resource/page/14/ (support article title and text via search summary; the fetched page did not contain the article) ; https://docs.opentrons.com/python-api/pipettes/partial-tip-pickup/.",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S72": {
+   "url": "https://patents.google.com/patent/US9238227",
+   "what_was_read": "https://patents.google.com/patent/US9238227 - Biotix, priority 2008-04-11 (fetched).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S73": {
+   "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP1884286NWB1/document.xml",
+   "what_was_read": "https://data.epo.org/publication-server/rest/v1.2/patents/EP1884286NWB1/document.xml - patent (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S74": {
+   "url": "https://www.fishersci.at/content/dam/fishersci/en_EU/promotions/TS_ClipTip_Pipetting_Systems/Thermo_Scientific_ClipTip_Technology_Part_2.pdf",
+   "what_was_read": "https://www.fishersci.at/content/dam/fishersci/en_EU/promotions/TS_ClipTip_Pipetting_Systems/Thermo_Scientific_ClipTip_Technology_Part_2.pdf and Part 3 - vendor notes (search summary; fetch of D21430 failed).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S75": {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10933411",
+   "what_was_read": "Patent family FR 3 026 658 (multichannel cone lip seal; ~5 N per cone, ~40 N for eight) - via search summary of https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10933411 (exact patent number not confirmed).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S76": {
+   "url": "https://patents.google.com/patent/US11534750B2/en",
+   "what_was_read": "https://patents.google.com/patent/US11534750B2/en - Beckman Coulter, priority 2017-01-13 (fetched).",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S77": {
+   "url": "https://docs.opentrons.com/ot-2/calibration/",
+   "what_was_read": "https://docs.opentrons.com/ot-2/calibration/ - no positioning numbers (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S78": {
+   "url": "https://arxiv.org/pdf/1709.05918",
+   "what_was_read": "https://arxiv.org/pdf/1709.05918 - fast desktop extrusion AM gantry accuracy (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S79": {
+   "url": "https://sienci.com/2022/09/09/stiffness-and-deflection-testing-on-the-longmill-mk2/",
+   "what_was_read": "https://sienci.com/2022/09/09/stiffness-and-deflection-testing-on-the-longmill-mk2/ - maker test (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S80": {
+   "url": "https://www.mycncuk.com/threads/7155-stiffness-measurements-cnc-mk3?p=56572",
+   "what_was_read": "https://www.mycncuk.com/threads/7155-stiffness-measurements-cnc-mk3?p=56572 - SECONDARY forum.",
+   "secondary": true,
+   "search_summary": false
+  },
+  "S81": {
+   "url": "https://mechanosynthesis.mit.edu/experimental-determination-of-kinematic-coupling-repeatability-in-industrial-and-laboratory-conditions",
+   "what_was_read": "https://mechanosynthesis.mit.edu/experimental-determination-of-kinematic-coupling-repeatability-in-industrial-and-laboratory-conditions (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S82": {
+   "url": "https://www.brooks.com/getmedia/3dd476e9-9925-41b4-b17f-0336f29e8bfa/PreciseFlex-400.pdf",
+   "what_was_read": "https://www.brooks.com/getmedia/3dd476e9-9925-41b4-b17f-0336f29e8bfa/PreciseFlex-400.pdf - datasheet (search summary).",
+   "secondary": false,
+   "search_summary": true
+  },
+  "S83": {
+   "url": "https://sites.northwestern.edu/htal/equipment/liquid-handling-equipment",
+   "what_was_read": "https://sites.northwestern.edu/htal/equipment/liquid-handling-equipment - SECONDARY facility page.",
+   "secondary": true,
+   "search_summary": false
+  },
+  "S84": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6328170/",
+   "what_was_read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6328170/ - Mayday et al., PLoS ONE 2019;14(1):e0206194 (fetched). Title names an assay; described here generically as a miniaturised 384-well preparation.",
+   "secondary": false,
+   "search_summary": false
+  },
+  "S85": {
+   "url": null,
+   "what_was_read": "Beckman Coulter application note on acoustic miniaturisation (vendor; URL omitted because its path names an assay; search summary only; not used for any number).",
+   "secondary": false,
+   "search_summary": true
+  }
+ }
+}

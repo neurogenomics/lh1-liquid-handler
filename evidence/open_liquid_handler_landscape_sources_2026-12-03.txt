@@ -1,0 +1,99 @@
+SOURCES FOR THE OPEN LIQUID-HANDLER SURVEY (docs/landscape.md)
+All seen on 2026-12-03. 'gh api' means the GitHub repository was read through the GitHub API (read-only).
+SECONDARY = not the project's own repository, documentation or peer-reviewed paper; treat its figures as approximate.
+
+[1] https://www.biorxiv.org/content/10.64898/2026.03.02.709168v1.full-text - OLH preprint full text (affiliations, design, methods, results, availability)
+[2] https://sciety.org/articles/activity/10.64898/2026.03.02.709168 - listing, version history, Arcadia Science evaluation note
+[3] https://scholars.duke.edu/publication/1706565 - Duke record of the preprint
+[4] gh api users/chory-lab/repos and git trees of each repo - repo list, licences, file trees (no CAD/BOM present)
+[5] gh api repos/chory-lab/oslhs: README.md, docs/tip_autocal.md, gateway/festo_configs/SETUP_NOTES.md, examples/duke/rig.toml
+[6] gh api repos/chory-lab/plr-turbidostat: README.md, AGENT_NOTES.md, CHANGELOG.md, calibration.md, tree
+[7] gh api repos/chory-lab/olh-pylabrobot: metadata, README (PyLabRobot fork, MIT)
+[8] gh api repos/chory-lab/festo-dev-fluid-control: metadata, tree (fork of Festo-se/festo-dev-fluid-control)
+[101] https://github.com/Opentrons/otone_hardware - gh metadata, README, tree
+[102] https://github.com/Opentrons/ot2 - gh metadata, README, tree
+[103] https://github.com/Opentrons/opentrons and opentrons-modules - gh metadata, org search
+[104] https://docs.opentrons.com/flex/open-source/ - page read
+[105] https://opentrons.com/robots/ot-2 - specifications page
+[106] https://en.wikipedia.org/wiki/Opentrons - SECONDARY (search snippet)
+[107] https://medium.com/re-form/advancing-biology-with-an-open-source-robot-fb7d834f846a - SECONDARY (snippet)
+[108] https://github.com/machineagency/jubilee - README, license.txt, CHANGELOG, tree
+[109] https://jubilee3d.com/index.php?title=Specs - page read
+[110] https://github.com/machineagency/science-jubilee - README, docs (pipette_tool, syringe_tool, tool_crash_detection, new_user_guide), tree
+[111] https://www.cei.washington.edu/recruiting-robots-for-materials-discovery/ - SECONDARY (snippet)
+[112] https://doi.org/10.1145/3313831.3376425 - citation only (403)
+[113] https://hackaday.com/2019/11/14/jubilee-a-toolchanging-homage-to-3d-printer-hackers-everywhere - SECONDARY
+[114] https://jubilee3d.github.io/faqs/e3d_toolplates.html; https://filastruder.com/products/jubilee-motion-platform-kit - SECONDARY (snippets)
+[115] https://github.com/e3donline/ToolChanger - README, tree
+[116] https://all3dp.com/4/e3d-discontinues-toolchanger-and-motion-system/; tctmagazine.com - SECONDARY
+[117] https://hackaday.com/2018/03/24/e3d-introduces-tool-changing-3d-printer - SECONDARY
+[118] https://pmc.ncbi.nlm.nih.gov/articles/PMC9151679/ - PHIL full text
+[119] https://github.com/CSDGroup/PHIL - README, LICENSE, tree
+[120] https://gitlab.com/open-la/pipettin-bot - GitLab API README, tree, MK3 BOM CSV
+[121] https://docs.openlabautomata.xyz/ - documentation
+[122] https://github.com/ac-rad/digital-pipette - README, CITATION, tree
+[123] https://github.com/ac-rad/digital-pipette-v2 - README, tree
+[124] https://pubs.rsc.org (D3DD00115F; D5DD00336A) - SECONDARY abstract snippets (full text 403)
+[125] https://pmc.ncbi.nlm.nih.gov/articles/PMC4368627/ - Open Labware paper, pipette section
+[126] https://github.com/pachterlab/poseidon - README, tree
+[127] https://www.nature.com/articles/s41598-019-48815-9 - SECONDARY (snippets; fetch blocked)
+[128] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4167991/ - SECONDARY (snippets)
+[129] https://github.com/pozzo-research-group/digital_pipette_server - repo description
+[130] https://github.com/hackerspace-ntnu/ot-one-robot - metadata, tree
+[201] https://pmc.ncbi.nlm.nih.gov/articles/PMC9168727 - Sidekick full text
+[202] gh api repos/rodolfokeesey/Liquid-Handler - metadata, tree, README
+[203] https://pmc.ncbi.nlm.nih.gov/articles/PMC7424513/ - OTTO full text
+[204] gh api repos/DrD-Flo/OTTO - LICENSE, Mechanical.md, tree
+[205] Semantic Scholar API record for DOI 10.1177/2472630319877374 - FINDUS abstract
+[206] https://pmc.ncbi.nlm.nih.gov/articles/PMC11421249/ - MULA full text
+[207] https://www.mdpi.com/2076-3417/10/3/814/htm - EvoBot full text
+[208] Semantic Scholar abstract, DOI 10.1177/2472630316689285 - EvoBot 2017
+[209] https://runi.ac.il/media/pp5bftyk/openlh.pdf - OpenLH paper
+[210] gh api repos/idc-milab/openlh - README, tree
+[211] https://pmc.ncbi.nlm.nih.gov/articles/PMC10955647 - BioCloneBot full text
+[212] gh api repos/KoaCWells/BioCloneBot - README, tree
+[213] https://pmc.ncbi.nlm.nih.gov/articles/PMC9041211 - OpenWorkstation full text
+[214] gh api repos/SebastianEggert/OpenWorkstation(_hardware)
+[215] https://pmc.ncbi.nlm.nih.gov/articles/PMC9645590 - Arizona/Stanford DIY robot
+[216] gh api repos/tlnagy/fractionation - README
+[217] gh api repos/qte77/i3mega-pipettebot - README, docs/hardware.md, 3d-parts.md, deck-layout.md, roadmap.md
+[218] https://qte77.github.io/pipettebot-sub-150-pipetting-robot/ - author write-up
+[219] gh api repos/sampleride/sampleride; users/sampleride/repos
+[220] https://pmc.ncbi.nlm.nih.gov/articles/PMC5473567/ - Steffens 2017
+[221] https://pmc.ncbi.nlm.nih.gov/articles/PMC13736979/ - Shirahata 2026
+[222] https://pmc.ncbi.nlm.nih.gov/articles/PMC9041172 - BioSamplr (Duke)
+[223] https://pmc.ncbi.nlm.nih.gov/articles/PMC9121357 - Gervasi 2021
+[224] gh api repos/Sean-Obi/automated-micropipetting-system - README, docs/testing.md, tree
+[225] gh api repos/Its-Triggy/multi-channel-pipette - README, tree
+[226] gh api repos/DevakC5/OpenPipette - README, tree
+[227] gh api repos/kostasl/pipettingRobot - README
+[228] https://library.kab.ac.ug/Record/doaj-art-97a06a6a27a74645a8e03a1865772323/Description - PALH abstract mirror, SECONDARY
+[229] https://research.monash.edu/en/publications/automated-liquid-handler-from-a-3d-printer/ - Kopyl record
+[230] https://blogs.ncl.ac.uk/kengng/?p=1463 - Ottomate autosampler, author blog
+[232] gh api repos/ishandutta2007/Awesome-Laboratory-Automation-Robot-Pipetting-Systems/readme - SECONDARY (software only)
+[233] web search summaries of iGEM pages (TU Darmstadt 2016 etc.) - SECONDARY (pages 403)
+[235] gh api repository metadata (stars/forks/issues/last push) for repos listed, incl. qte77/so101-biolab-automation, zlite/liquid-handler
+[301] gh api repos/zlite/liquid-handler-marlin - metadata, README.md, file tree, last commit
+[302] gh api repos/zlite/liquid-handler-marlin contents: marlin/LIQUID_HANDLER_BUILD.md, AGENTS.md, marlin/Marlin/Configuration.h (selected defines)
+[303] gh api repos/zlite/liquid-handler-marlin contents: cad/side-reservoir/README.md, LH_dimensions.json
+[304] gh api repos/zlite/liquid-handler-marlin contents: m5stack-controller/README.md; artifacts/ file names
+[305] gh api repos/zlite/Jubilee-drive - metadata, README.md, tree
+[306] gh api repos/RicktheF22Raptor/jubilee-3D-Automatic-pipette-tool- - metadata, README.md, tree
+[307] web search summary for "How to convert a 3D printer to a personal automated liquid handler" - SECONDARY (PALH authors/affiliation Brown; Kopyl Ender 3 Pro detail)
+[308] https://research.wur.nl/en/publications/ender3-3d-printer-kit-transformed-into-open-programmable-syringe- - Baas & Saggiomo record/abstract
+[309] gh api repos/Lambda-Biolab/dpette-usb-driver - metadata, README
+[310] gh api repos/xg590/Learn_dPettePlus - metadata, README
+[311] gh api repos/kelvinchow23/picus2 - metadata, README
+[312] gh api repos/Technoka/pipette - metadata (empty repository)
+[313] gh api repos/zlite/liquid-handler - metadata, README, tree (SO-101 arm syringe end effector)
+[314] Creality support/compare/store pages via web search summary (Ender-3 V3 SE) - SECONDARY
+[315] https://www.prusa3d.com/product/prusa-core-one/ - product page read
+[316] https://www.prusa3d.com/product/original-prusa-xl-assembled-5-toolhead-3d-printer/ - product page read
+[317] gh api repos/VoronDesign/Voron-2 - metadata, README; https://docs.vorondesign.com/build/startup/ (no spec detail)
+[318] ratrig.com / us.ratrig.com product pages via web search snippets - SECONDARY
+[319] shop.carbide3d.com product/collection pages via web search snippets - SECONDARY
+[320] sienci.com posts (2021-12-30 MK2; MK2.5 pricing) via web search snippets - SECONDARY
+[321] https://mkdocs-site-pipettin-bot-c53301f6e672325d7f7c6b853ac7d6eb1cdcd9.gitlab.io/Knowledgebase/Kinematic-Coupling - search snippet, SECONDARY
+[322] https://mechanosynthesis.mit.edu/experimental-determination-of-kinematic-coupling-repeatability-in-industrial-and-laboratory-conditions and MIT 2.70 kinematic coupling review - search snippets, SECONDARY
+[unresolved] https://www.hardware-x.com/article/S2468-0672(26)00087-8/fulltext - cited in liquid-handler-marlin README; HTTP 403, identity not found
+NOTE: Part 3 platform facts were gathered directly because a delegated platform search was cut off by a usage limit. Several price/spec items are SECONDARY search snippets and should be re-checked on the manufacturer page before publication.

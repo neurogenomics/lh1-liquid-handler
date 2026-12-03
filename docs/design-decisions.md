@@ -37,4 +37,4 @@ An independent check found the earlier latch could not be opened by the machine:
 
 ## 8. The MVP first
 
-The first build is the starter's own frame and enclosure with one carriage, one eight-channel pipette held by a manual clamp and a passive deck. It does not depend on the latch or dock, whose problems are unsolved. Each later stage adds hardware without throwing any away ([roadmap](roadmap.md)).
+The first build is the starter's own frame and enclosure with one carriage, one eight-channel pipette held by a manual clamp and a passive deck. It does not depend on the latch or dock, whose problems are unsolved. Each later stage adds hardware without throwing any away ([build path](build-path.md)).

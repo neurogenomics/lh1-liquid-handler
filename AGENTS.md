@@ -12,7 +12,7 @@
 
 ## Engineering standards
 
-Follow Nathan's engineering standards (in `~/.codex/AGENTS.md` and `~/.claude/CLAUDE.md`):
+Follow the maintainers' engineering standards:
 
 - Start from a GitHub issue in a milestone; create both if missing.
 - Branch `<issue#>-short-slug`; never commit straight to the default branch (it is protected).
