@@ -1,0 +1,232 @@
+TWO MORE COLUMNS FOR THE LH-1 CAPABILITY COMPARISON: OPENTRONS OT-2 AND THE DUKE OPEN LIQUID HANDLER
+Compiled 2026-12-07. Extends evidence/capability_comparison_2026-11-24.json.
+
+Compiled on 2026-12-07 from the sources listed. Rows use the capability names of the 2026-11-24 comparison. OT-2 figures are the maker's claims on its product and tech-spec pages; the maker's documentation host (docs.opentrons.com) timed out on every attempt and its module product pages returned HTTP 403, so anything only stated there is marked NOT LOADED. Duke figures come from the preprint (not peer-reviewed) and, where marked, from the project's public code as summarised in docs/landscape.md (read 2026-12-03). Nothing here was measured by this project.
+
+==============================================================================================================
+1. STATUS / EVIDENCE BASE
+==============================================================================================================
+  Opentrons OT-2:
+    Commercial product, on sale (the product page offers it for purchase on 2026-12-07; no end-of-sale notice found).
+  Duke OLH:
+    Preprint, not peer-reviewed (posted 2026-03-03). Two machines built by the makers: the first and a replica built from the parts list and assembly guide. The build package (CAD, parts list, wiring, assembly guide) is not public; it is promised on final publication.
+  Sources: O1; D1, D2
+
+==============================================================================================================
+2. FOOTPRINT W X D X H
+==============================================================================================================
+  Opentrons OT-2:
+    630 x 570 x 660 mm (W, D, H).
+  Duke OLH:
+    About 600 x 600 mm (the preprint's figure; height not stated). Enclosed wet deck with a separate electronics cabinet at the side.
+  Sources: O1, O2; D1
+
+==============================================================================================================
+3. MASS
+==============================================================================================================
+  Opentrons OT-2:
+    48 kg.
+  Duke OLH:
+    Not stated.
+  Sources: O1; D1
+
+==============================================================================================================
+4. DECK POSITIONS
+==============================================================================================================
+  Opentrons OT-2:
+    11 deck slots plus a removable trash bin.
+  Duke OLH:
+    Sheet-metal deck plate with a hole pattern and swappable interface plates (M3 and M6 features) for nests and fixtures. Pipetting reach 550 x 520 mm, gripper reach 550 x 550 mm. Number of positions not stated; the demonstration deck held culture and media plates, tip racks, the plate reader and tip washers.
+  Sources: O1, O2; D1, D2
+
+==============================================================================================================
+5. LABWARE FORMATS
+==============================================================================================================
+  Opentrons OT-2:
+    Deck slots take SBS-footprint labware. The full labware list was NOT LOADED (documentation host).
+  Duke OLH:
+    96-well plates; custom machined or 3D-printed fixtures. Festo-compatible 1,000 uL tips.
+  Sources: O1, O5; D1, D2
+
+==============================================================================================================
+6. PIPETTING CHANNELS AND VOLUME RANGES
+==============================================================================================================
+  Opentrons OT-2:
+    Two mounts, one or two pipettes. GEN2 models offered: P20 (1-20 uL) and P300 (20-300 uL) in single- and eight-channel versions; P1000 (100-1,000 uL) single-channel only. No 96-channel head offered for the OT-2 on the pages read. (Ranges per model are read from the tech-spec tiers; the per-model page was NOT LOADED.)
+  Duke OLH:
+    One eight-channel pneumatic head: a pressure and vacuum generator with a valve per channel; volume is set by how long the valve opens. Tested 20-200 uL; calibrated working range 20-100 uL dispense and 20-200 uL aspirate (code). No single-channel tool. Per-channel valves let one move deliver a different volume to each well.
+  Sources: O1, O2, O5; D1, D2
+
+==============================================================================================================
+7. AUTOMATIC PIPETTE EXCHANGE
+==============================================================================================================
+  Opentrons OT-2:
+    No automatic exchange found on the pages read; pipettes are chosen at purchase and fitted to the two mounts.
+  Duke OLH:
+    No. Two fixed tools, the pipetting head and the gripper, each on its own Z axis.
+  Sources: O1; D1
+
+==============================================================================================================
+8. PARTIAL-COLUMN TIP PICK-UP
+==============================================================================================================
+  Opentrons OT-2:
+    NOT FOUND on the pages read; the documentation that would state it was NOT LOADED.
+  Duke OLH:
+    Not described.
+  Sources: O5; D1
+
+==============================================================================================================
+9. STATED ACCURACY AND PRECISION
+==============================================================================================================
+  Opentrons OT-2:
+    Product page: 'Accuracy: 15% at 1uL; Precision: 5% at 1uL' (pipette model not named). Per-pipette accuracy tables NOT LOADED.
+  Duke OLH:
+    Measured by the makers, by dye absorbance against a standard curve, 20-200 uL, n = 80 per condition: mean absolute error 4.05 uL with new tips (RMSE 7.00 uL) against 7.17 uL by hand with a P1000 (RMSE 10.45 uL); reused bleach-washed tips 4.14 uL (RMSE 5.42 uL). No CV per volume. Positional repeatability not stated; later probing found hand-taught positions 0.3-0.8 mm off (code).
+  Sources: O1, O5; D1, D2
+
+==============================================================================================================
+10. LIQUID-LEVEL SENSING AND PIPETTING VERIFICATION
+==============================================================================================================
+  Opentrons OT-2:
+    None listed on the pages read; the documentation that would describe sensors was NOT LOADED.
+  Duke OLH:
+    Not described in the preprint. A tip counts as seated when Z reaches a set depth; tip racks are calibrated automatically by probing with the Z motor's torque (code, November 2026). Each run writes an audit trail of measurements, decisions and executed commands.
+  Sources: O1, O5; D1, D2
+
+==============================================================================================================
+11. TIP HANDLING AND CAPACITY
+==============================================================================================================
+  Opentrons OT-2:
+    Tip racks in deck slots; removable trash bin. No tip stacker found for the OT-2.
+  Duke OLH:
+    Tips are washed and reused: a 3D-printed washer with bleach and water reservoirs, pumped refill and waste. No tip stacker.
+  Sources: O1, O2; D1
+
+==============================================================================================================
+12. PLATE GRIPPER AND LABWARE MOVEMENT
+==============================================================================================================
+  Opentrons OT-2:
+    None. The OT-2 module list is magnetic, temperature, thermocycler, heater-shaker and HEPA; the gripper is listed for the Flex only.
+  Duke OLH:
+    Parallel gripper (Festo EHPS-16-A) on its own 200 mm Z slide, for plates and lids. Payload and force not stated.
+  Sources: O1, O2; D1
+
+==============================================================================================================
+13. ON-DECK THERMOCYCLER
+==============================================================================================================
+  Opentrons OT-2:
+    A thermocycler module is offered for the OT-2. Its specifications were NOT LOADED (module page HTTP 403, documentation host timed out).
+  Duke OLH:
+    None.
+  Sources: O1, O6; D1
+
+==============================================================================================================
+14. HEATER-SHAKER
+==============================================================================================================
+  Opentrons OT-2:
+    Heater-Shaker module, 'compatible with both the OT-2 and Flex': 200-3,000 rpm, 2 mm orbit, 37-95 C, +/-0.5 C at 55 C; from USD 4,150.
+  Duke OLH:
+    None in the build described; shakers are named only as possible peripherals.
+  Sources: O3; D1
+
+==============================================================================================================
+15. MAGNETIC SEPARATION
+==============================================================================================================
+  Opentrons OT-2:
+    A magnetic module is offered for the OT-2. Its specifications were NOT LOADED.
+  Duke OLH:
+    None.
+  Sources: O1, O6; D1
+
+==============================================================================================================
+16. TEMPERATURE CONTROL (OTHER THAN THE THERMOCYCLER)
+==============================================================================================================
+  Opentrons OT-2:
+    A temperature module is offered for the OT-2. Its specifications were NOT LOADED.
+  Duke OLH:
+    None: no heating or cooling on the deck.
+  Sources: O1, O6; D1
+
+==============================================================================================================
+17. OTHER MODULES (PLATE READER, STACKER, HEPA, UV)
+==============================================================================================================
+  Opentrons OT-2:
+    HEPA module for the OT-2: H14 filter, 99.99 % at 0.3 um, 0.5-1.0 m/s downflow, from USD 6,850; the maker says it should never be used for pathogens. No plate reader or stacker found for the OT-2.
+  Duke OLH:
+    Absorbance plate reader in one deck position (Byonoy Absorbance 96); peristaltic pumps; 3D-printed tip washer. HEPA-filtered inflow is listed as a future improvement.
+  Sources: O4, O2; D1
+
+==============================================================================================================
+18. ENCLOSURE AND SAFETY
+==============================================================================================================
+  Opentrons OT-2:
+    'Full polycarbonate enclosure'; 'not a sterile environment'. Whether opening the door stops motion is not stated on the pages read. Certifications listed: CE, FCC, NRTL, CB, ISO 9001.
+  Duke OLH:
+    Fully enclosed wet deck; electronics in a separate cabinet. A safety relay and magnetic door switches remove motion power when the door opens; dual-channel emergency stops. No certification stated.
+  Sources: O1; D1
+
+==============================================================================================================
+19. CONTROL SOFTWARE AND HOW PROTOCOLS ARE WRITTEN
+==============================================================================================================
+  Opentrons OT-2:
+    Opentrons App, Protocol Designer and Python API. PyLabRobot lists the OT-2 as 'Mostly' supported (read from a summary of a truncated page; SECONDARY).
+  Duke OLH:
+    PyLabRobot is the control layer. It sends gRPC requests to a server on the robot's embedded computer, which drives the axis, valve and gripper controllers over Modbus TCP. Later code moved to Festo's own gateway, two of whose dependencies are private to Festo's GitHub organisation (code).
+  Sources: O1, P2; D1, D2
+
+==============================================================================================================
+20. OPENNESS (HARDWARE, FIRMWARE, API, LICENCE)
+==============================================================================================================
+  Opentrons OT-2:
+    Maker: 'Opentrons software is open-source'; licence not read. No hardware design files found.
+  Duke OLH:
+    Control code public on GitHub; the lab's site lists its own repositories under the MIT licence. Hardware licence not stated; build package not yet released.
+  Sources: O1; D2, D3
+
+==============================================================================================================
+21. EXPANDABILITY AND UPGRADE PATH
+==============================================================================================================
+  Opentrons OT-2:
+    Pipettes chosen per mount; modules added on deck slots.
+  Duke OLH:
+    Modular deck interface plates; the authors list tool changing and further multichannel options as future work.
+  Sources: O1; D1
+
+==============================================================================================================
+22. LIST PRICE OR PRICE CLASS
+==============================================================================================================
+  Opentrons OT-2:
+    From USD 15,950 (base robot with one GEN2 single-channel pipette). HEPA module from USD 6,850; Heater-Shaker from USD 4,150. Other module prices NOT LOADED.
+  Duke OLH:
+    Parts 'under $40,000' (USD), no breakdown; whether this includes the plate reader, pumps or computer is not stated. Festo provided materials and components.
+  Sources: O1, O3, O4, O6; D1
+
+==============================================================================================================
+23. SERVICE AND SUPPORT
+==============================================================================================================
+  Opentrons OT-2:
+    One-year warranty; 60-day return.
+  Duke OLH:
+    None: self-built. The makers offer early access to documentation on request.
+  Sources: O1; D1
+
+==============================================================================================================
+24. REGULATORY AND VALIDATION DOCUMENTATION
+==============================================================================================================
+  Opentrons OT-2:
+    'Not certified/validated (IVD, GMP)'.
+  Duke OLH:
+    None stated.
+  Sources: O1; D1
+
+SOURCES
+  O1  https://opentrons.com/products/ot-2-robot  (2026-12-07) OT-2 product page: dimensions, weight, deck, pipette models, mounts, accuracy line, modules offered, enclosure, certifications, software, price, warranty.
+  O2  https://opentrons.com/ot-2/techspecs/  (2026-12-07) OT-2 and Flex tech-spec comparison: dimensions, deck, pipette volume tiers, module lists.
+  O3  https://opentrons.com/products/heater-shaker-module  (2026-12-07) Heater-Shaker: speed, orbit, temperature range and accuracy, compatibility with OT-2 and Flex, price.
+  O4  https://opentrons.com/products/hepa-module  (2026-12-07) OT-2 HEPA module: filter class, efficiency, airflow, price, not for pathogens.
+  O5  https://docs.opentrons.com/v2/new_pipette.html  (2026-12-07) Opentrons Python API documentation (pipettes, modules, deck, partial tip pick-up). NOT LOADED (timed out on every attempt)
+  O6  https://opentrons.com/products/magnetic-module-gen2  (2026-12-07) Thermocycler, temperature and magnetic module product pages. NOT LOADED (HTTP 403)
+  P2  https://docs.pylabrobot.org/dev/user_guide/machines.html  (2026-12-07) PyLabRobot support table: OT-2 'Mostly'. SECONDARY (third-party project; read from a summary of a truncated page)
+  D1  https://www.biorxiv.org/content/10.64898/2026.03.02.709168v1.full.pdf  (2026-12-07) Golas et al., 'A Purpose-Built Open Source Liquid Handler for Industry-Class Automated Experiments', full preprint PDF including supplementary figures. PREPRINT (not peer-reviewed)
+  D3  https://chorylab.com/open-source-resources  (2026-12-07) The makers' lab page: repositories and licences, build package status.
+  D2  docs/landscape.md, section 'The Duke Open Liquid Handler in depth' (the project's public code, read 2026-12-03)

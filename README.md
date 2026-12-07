@@ -112,7 +112,7 @@ Each argument is set out at its strongest in [docs/alternatives.md](docs/alterna
 
 ## How it compares
 
-A survey of 36 open projects is in [docs/landscape.md](docs/landscape.md); the comparison with two commercial machines is in [docs/comparison.md](docs/comparison.md). Accuracy figures are each project's own, and their methods differ.
+A survey of 36 open projects is in [docs/landscape.md](docs/landscape.md); the comparison with three commercial machines (Opentrons Flex and OT-2, Hamilton STARlet) and the Duke Open Liquid Handler is in [docs/comparison.md](docs/comparison.md). Accuracy figures are each project's own, and their methods differ.
 
 | Machine | Built? | Channels | Plate places | Enclosed | Plate mover | How it pipettes | Measured accuracy | Design files | Cost (source, date) | Where it beats LH-1 |
 |---|---|---|---|---|---|---|---|---|---|---|
