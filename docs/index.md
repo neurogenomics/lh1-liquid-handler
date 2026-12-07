@@ -47,7 +47,7 @@ We designed automatic tool exchange twice and it failed two independent design c
 - [The first-stage machine (MVP)](mvp.md)
 - [Bench rig (the Stage 0 test stand)](bench-rig.md)
 - [Capabilities as designed](capabilities.md)
-- [Comparison with the Opentrons Flex and Hamilton STARlet](comparison.md)
+- [Comparison with the Opentrons Flex and OT-2, the Hamilton STARlet and the Duke Open Liquid Handler](comparison.md)
 - [Architecture](architecture.md)
 - [Design decisions](design-decisions.md)
 - [Open problems](open-problems.md)

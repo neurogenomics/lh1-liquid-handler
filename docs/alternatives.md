@@ -62,7 +62,7 @@ So, for a small lab running small, irregular batches of multi-step work, one tip
 
 ## 4. "Just buy one"
 
-**The argument at its strongest.** Commercial low-cost robots exist, are built, measured and supported, and cost less than a person's time spent building one. The [Opentrons OT-2](https://opentrons.com/robots/ot-2) was priced at about USD 5,000 in a [2020 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7576741). The [Opentrons Flex](https://docs.opentrons.com/flex/system-description/specs/) robot lists at USD 38,125 with pipettes extra ([shop page](https://shop.opentrons.com/opentrons-flex-robot/), read 24 November 2026). Second-hand machines from larger makers are advertised too, though asking prices vary widely and are not sale prices (see [comparison](comparison.md)). A home-built robot has no warranty, no service, no validation and no track record.
+**The argument at its strongest.** Commercial low-cost robots exist, are built, measured and supported, and cost less than a person's time spent building one. The [Opentrons OT-2](https://opentrons.com/robots/ot-2) was priced at about USD 5,000 in a [2020 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7576741); the maker now lists it from USD 15,950 with one pipette ([product page](https://opentrons.com/products/ot-2-robot), read 7 December 2026). The [Opentrons Flex](https://docs.opentrons.com/flex/system-description/specs/) robot lists at USD 38,125 with pipettes extra ([shop page](https://shop.opentrons.com/opentrons-flex-robot/), read 24 November 2026). Second-hand machines from larger makers are advertised too, though asking prices vary widely and are not sale prices (see [comparison](comparison.md)). A home-built robot has no warranty, no service, no validation and no track record.
 
 **Our answer.** If you can, and you need results soon, buy one. Today every commercial machine beats LH-1 on every measured property, because LH-1 has no measured properties. In particular:
 
@@ -76,7 +76,7 @@ So, for a small lab running small, irregular batches of multi-step work, one tip
 | Support and warranty | yes | 1 year, with service plans | none |
 | Hardware design files | reference model only ([repository](https://github.com/Opentrons/ot2)) | none ([open-source page](https://docs.opentrons.com/flex/open-source/)) | all of them, under an open hardware licence |
 
-The last row is the only one where LH-1 offers something, and it is a design, not a machine. A full comparison with the Flex and the Hamilton STARlet is in [comparison.md](comparison.md).
+The last row is the only one where LH-1 offers something, and it is a design, not a machine. A full comparison with the Flex, the OT-2, the Hamilton STARlet and the Duke Open Liquid Handler is in [comparison.md](comparison.md).
 
 ## 5. "Use industrial parts, like the Duke machine"
 
@@ -108,4 +108,4 @@ LH-1 bets that hobby-grade bought parts can get near that performance for much l
 - [The build path](build-path.md)
 - [Why each part is as it is](why-this-design.md)
 - [The other open machines](landscape.md) and [pipetting](pipetting.md)
-- [Comparison with two commercial machines](comparison.md)
+- [Comparison with three commercial machines and the Duke machine](comparison.md)
